@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：99 / 624
+- 已翻譯：122 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -119,6 +119,34 @@
 | 3627-match-ergonomics-2024 | Match Ergonomics 2024 | done | 2026-03-12 |
 | 3668-async-closures | Async Closures | done | 2026-03-12 |
 
-## Wave 4+
+## Wave 4 — 語言特性與工具鏈 ✅ 完成
 
-其餘 RFC 翻譯進度將在 Wave 4 開始後更新。
+| RFC | 標題 | 狀態 | 日期 |
+|-----|------|------|------|
+| 0132-ufcs | UFCS | done | 2026-03-12 |
+| 0136-no-privates-in-public | No Privates in Public | done | 2026-03-12 |
+| 1624-loop-break-value | Loop Break Value | done | 2026-03-12 |
+| 2229-capture-disjoint-fields | Capture Disjoint Fields | done | 2026-03-12 |
+| 2361-dbg-macro | dbg! Macro | done | 2026-03-12 |
+| 2363-arbitrary-enum-discriminant | Arbitrary Enum Discriminant | done | 2026-03-12 |
+| 2383-lint-reasons | Lint Reasons | done | 2026-03-12 |
+| 2451-re-rebalancing-coherence | Re-rebalancing Coherence | done | 2026-03-12 |
+| 2514-union-initialization-and-drop | Union Initialization and Drop | done | 2026-03-12 |
+| 2528-type-changing-struct-update-syntax | Type-changing Struct Update Syntax | done | 2026-03-12 |
+| 2845-supertrait-item-shadowing | Supertrait Item Shadowing | done | 2026-03-12 |
+| 2920-inline-const | Inline Const | done | 2026-03-12 |
+| 3107-derive-default-enum | Derive Default Enum | done | 2026-03-12 |
+| 3151-scoped-threads | Scoped Threads | done | 2026-03-12 |
+| 3216-closure-lifetime-binder | Closure Lifetime Binder | done | 2026-03-12 |
+| 3324-dyn-upcasting | Dyn Upcasting | done | 2026-03-12 |
+| 3484-unsafe-extern-blocks | Unsafe Extern Blocks | done | 2026-03-12 |
+| 3514-float-semantics | Float Semantics | done | 2026-03-12 |
+| 3535-constants-in-patterns | Constants in Patterns | done | 2026-03-12 |
+| 3559-rust-has-provenance | Rust Has Provenance | done | 2026-03-12 |
+| 3637-guard-patterns | Guard Patterns | done | 2026-03-12 |
+| 3698-declarative-derive-macros | Declarative Derive Macros | done | 2026-03-12 |
+| 3809-derive-from | Derive From | done | 2026-03-12 |
+
+## Wave 5+
+
+其餘 RFC 翻譯進度將在 Wave 5 開始後更新。
