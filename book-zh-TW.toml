@@ -1,0 +1,20 @@
+[book]
+title = "Rust RFC 手冊（繁體中文）"
+language = "zh-TW"
+src = "src-zh-TW"
+
+[output.html]
+smart-punctuation = true
+no-section-label = true
+git-repository-url = "https://github.com/rust-lang/rfcs"
+site-url = "/rfcs/zh-TW/"
+
+[output.html.search]
+heading-split-level = 0
+
+[output.html.playground]
+runnable = false
+
+[build]
+build-dir = "book-zh-TW"
+extra-watch-dirs = ["text-zh-TW"]
