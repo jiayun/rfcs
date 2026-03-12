@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：26 / 624
+- 已翻譯：73 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -35,6 +35,58 @@
 | 3501-edition-2024 | Edition 2024 | done | 2026-03-12 |
 | 3513-gen-blocks | Gen Blocks | done | 2026-03-12 |
 
-## Wave 2-4
+## Wave 2 — 型別系統與核心語言 ✅ 完成
 
-其餘 RFC 翻譯進度將在 Wave 2 開始後更新。
+| RFC | 標題 | 狀態 | 日期 |
+|-----|------|------|------|
+| 0019-opt-in-builtin-traits | Opt-in Builtin Traits | done | 2026-03-12 |
+| 0034-bounded-type-parameters | Bounded Type Parameters | done | 2026-03-12 |
+| 0049-match-arm-attributes | Match Arm Attributes | done | 2026-03-12 |
+| 0066-better-temporary-lifetimes | Better Temporary Lifetimes | done | 2026-03-12 |
+| 0068-const-unsafe-pointers | Const/Unsafe Pointers | done | 2026-03-12 |
+| 0087-trait-bounds-with-plus | Trait Bounds with Plus | done | 2026-03-12 |
+| 0107-pattern-guards-with-bind-by-move | Pattern Guards with Bind-by-Move | done | 2026-03-12 |
+| 0123-share-to-threadsafe | Share to Threadsafe | done | 2026-03-12 |
+| 0135-where | Where Clauses | done | 2026-03-12 |
+| 0160-if-let | If Let | done | 2026-03-12 |
+| 0192-bounds-on-object-and-generic-types | Bounds on Object and Generic Types | done | 2026-03-12 |
+| 0201-error-chaining | Error Chaining | done | 2026-03-12 |
+| 0213-defaulted-type-params | Defaulted Type Params | done | 2026-03-12 |
+| 0214-while-let | While Let | done | 2026-03-12 |
+| 0221-panic | Panic | done | 2026-03-12 |
+| 0234-variants-namespace | Variants Namespace | done | 2026-03-12 |
+| 0236-error-conventions | Error Conventions | done | 2026-03-12 |
+| 0241-deref-conversions | Deref Conversions | done | 2026-03-12 |
+| 0243-trait-based-exception-handling | Trait-based Exception Handling | done | 2026-03-12 |
+| 0246-const-vs-static | Const vs Static | done | 2026-03-12 |
+| 0320-nonzeroing-dynamic-drop | Nonzeroing Dynamic Drop | done | 2026-03-12 |
+| 0385-module-system-cleanup | Module System Cleanup | done | 2026-03-12 |
+| 0387-higher-ranked-trait-bounds | Higher-Ranked Trait Bounds | done | 2026-03-12 |
+| 0390-enum-namespacing | Enum Namespacing | done | 2026-03-12 |
+| 0445-extension-trait-conventions | Extension Trait Conventions | done | 2026-03-12 |
+| 0453-macro-reform | Macro Reform | done | 2026-03-12 |
+| 0474-path-reform | Path Reform | done | 2026-03-12 |
+| 0490-dst-syntax | DST Syntax | done | 2026-03-12 |
+| 0529-conversion-traits | Conversion Traits | done | 2026-03-12 |
+| 0534-deriving2derive | Deriving to Derive | done | 2026-03-12 |
+| 0546-Self-not-sized-by-default | Self Not Sized by Default | done | 2026-03-12 |
+| 0550-macro-future-proofing | Macro Future Proofing | done | 2026-03-12 |
+| 0560-integer-overflow | Integer Overflow | done | 2026-03-12 |
+| 0587-fn-return-should-be-an-associated-type | Fn Return as Associated Type | done | 2026-03-12 |
+| 0593-forbid-Self-definitions | Forbid Self Definitions | done | 2026-03-12 |
+| 0599-default-object-bound | Default Object Bound | done | 2026-03-12 |
+| 0738-variance | Variance | done | 2026-03-12 |
+| 0769-sound-generic-drop | Sound Generic Drop | done | 2026-03-12 |
+| 0953-op-assign | Operator Assign | done | 2026-03-12 |
+| 0982-dst-coercion | DST Coercion | done | 2026-03-12 |
+| 1023-rebalancing-coherence | Rebalancing Coherence | done | 2026-03-12 |
+| 1066-safe-mem-forget | Safe mem::forget | done | 2026-03-12 |
+| 1105-api-evolution | API Evolution | done | 2026-03-12 |
+| 1122-language-semver | Language Semver | done | 2026-03-12 |
+| 1184-stabilize-no_std | Stabilize no_std | done | 2026-03-12 |
+| 1191-hir | HIR | done | 2026-03-12 |
+| 1192-inclusive-ranges | Inclusive Ranges | done | 2026-03-12 |
+
+## Wave 3-4
+
+其餘 RFC 翻譯進度將在 Wave 3 開始後更新。
