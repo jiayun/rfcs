@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：73 / 624
+- 已翻譯：99 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -87,6 +87,38 @@
 | 1191-hir | HIR | done | 2026-03-12 |
 | 1192-inclusive-ranges | Inclusive Ranges | done | 2026-03-12 |
 
-## Wave 3-4
+## Wave 3 — 進階語言特性與生態系統 ✅ 完成
 
-其餘 RFC 翻譯進度將在 Wave 3 開始後更新。
+| RFC | 標題 | 狀態 | 日期 |
+|-----|------|------|------|
+| 1216-bang-type | Bang Type (!) | done | 2026-03-12 |
+| 1238-nonparametric-dropck | Nonparametric Dropck | done | 2026-03-12 |
+| 1327-dropck-param-eyepatch | Dropck Param Eyepatch | done | 2026-03-12 |
+| 1444-union | Union | done | 2026-03-12 |
+| 1566-proc-macros | Proc Macros | done | 2026-03-12 |
+| 1681-macros-1.1 | Macros 1.1 | done | 2026-03-12 |
+| 1733-trait-alias | Trait Alias | done | 2026-03-12 |
+| 2033-experimental-coroutines | Experimental Coroutines | done | 2026-03-12 |
+| 2071-impl-trait-existential-types | Impl Trait Existential Types | done | 2026-03-12 |
+| 2093-infer-outlives | Infer Outlives | done | 2026-03-12 |
+| 2115-argument-lifetimes | Argument Lifetimes | done | 2026-03-12 |
+| 2175-if-while-or-patterns | If/While Or Patterns | done | 2026-03-12 |
+| 2580-ptr-meta | Pointer Metadata | done | 2026-03-12 |
+| 2592-futures | Futures | done | 2026-03-12 |
+| 2788-standard-lazy-types | Standard Lazy Types | done | 2026-03-12 |
+| 2795-format-args-implicit-identifiers | Format Args Implicit Identifiers | done | 2026-03-12 |
+| 2909-destructuring-assignment | Destructuring Assignment | done | 2026-03-12 |
+| 2945-c-unwind-abi | C-unwind ABI | done | 2026-03-12 |
+| 3086-macro-metavar-expr | Macro Metavar Expr | done | 2026-03-12 |
+| 3128-io-safety | I/O Safety | done | 2026-03-12 |
+| 3245-refined-impls | Refined Impls | done | 2026-03-12 |
+| 3308-offset_of | offset_of! | done | 2026-03-12 |
+| 3425-return-position-impl-trait-in-traits | RPITIT | done | 2026-03-12 |
+| 3467-unsafe-pinned | Unsafe Pinned | done | 2026-03-12 |
+| 3550-new-range | New Range | done | 2026-03-12 |
+| 3627-match-ergonomics-2024 | Match Ergonomics 2024 | done | 2026-03-12 |
+| 3668-async-closures | Async Closures | done | 2026-03-12 |
+
+## Wave 4+
+
+其餘 RFC 翻譯進度將在 Wave 4 開始後更新。
