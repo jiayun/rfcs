@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：368 / 624
+- 已翻譯：393 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -441,3 +441,33 @@
 | 3558-libtest-json | done | 2026-03-13 |
 | 3671-promote-aarch64-apple-darwin-to-tier-1 | done | 2026-03-13 |
 | 3673-rustdoc-types-maintainers | done | 2026-03-13 |
+
+## Wave 15 — 中型 RFC 批量翻譯 V ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0565-show-string-guidelines | done | 2026-03-13 |
+| 0592-c-str-deref | done | 2026-03-13 |
+| 0979-align-splitn-with-other-languages | done | 2026-03-13 |
+| 1040-duration-reform | done | 2026-03-13 |
+| 1047-socket-timeouts | done | 2026-03-13 |
+| 1048-rename-soft-link-to-symlink | done | 2026-03-13 |
+| 1361-cargo-cfg-dependencies | done | 2026-03-13 |
+| 1542-try-from | done | 2026-03-13 |
+| 1559-attributes-with-literals | done | 2026-03-13 |
+| 1665-windows-subsystem | done | 2026-03-13 |
+| 1857-stabilize-drop-order | done | 2026-03-13 |
+| 1860-manually-drop | done | 2026-03-13 |
+| 2132-copy-closures | done | 2026-03-13 |
+| 2133-all-the-clones | done | 2026-03-13 |
+| 2226-fmt-debug-hex | done | 2026-03-13 |
+| 2294-if-let-guard | done | 2026-03-13 |
+| 2298-macro-at-most-once-rep | done | 2026-03-13 |
+| 2412-optimize-attr | done | 2026-03-13 |
+| 2561-future-possibilities | done | 2026-03-13 |
+| 3014-must-not-suspend-lint | done | 2026-03-13 |
+| 3119-rust-crate-ownership | done | 2026-03-13 |
+| 3399-cfg-attribute-in-where | done | 2026-03-13 |
+| 3771-demote-i686-pc-windows-gnu | done | 2026-03-13 |
+| 3841-demote-x86_64-apple-darwin | done | 2026-03-13 |
+| 3872-crates-io-security | done | 2026-03-13 |
