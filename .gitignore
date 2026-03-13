@@ -3,3 +3,5 @@ book/
 src/
 book-zh-TW/
 src-zh-TW/
+
+.claude/settings.local.json

@@ -56,11 +56,21 @@ def main():
         collect(summary, TEXT_DIR, 0)
 
     # Build with mdbook using the zh-TW config
+    # mdbook 0.5+ removed --config flag, so temporarily swap book.toml
+    original_toml = Path('book.toml')
+    backup_toml = Path('book.toml.bak')
     try:
-        subprocess.call(['mdbook', 'build', '--config', str(TOML)])
+        if original_toml.exists():
+            original_toml.rename(backup_toml)
+        shutil.copy2(TOML, original_toml)
+        subprocess.call(['mdbook', 'build'])
     except FileNotFoundError:
         print('Error: mdbook not found. Install it with: cargo install mdbook')
         sys.exit(1)
+    finally:
+        original_toml.unlink(missing_ok=True)
+        if backup_toml.exists():
+            backup_toml.rename(original_toml)
 
 
 def collect(summary, path, depth):

@@ -4,6 +4,7 @@ language = "zh-TW"
 src = "src-zh-TW"
 
 [output.html]
+theme = "theme-zh-TW"
 smart-punctuation = true
 no-section-label = true
 git-repository-url = "https://github.com/rust-lang/rfcs"
