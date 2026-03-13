@@ -1,4 +1,4 @@
-> 本文為 [RFC 0940](../text/0940-hyphens-considered-harmful.md) 的繁體中文翻譯。
+> 本文為 [RFC 0940](https://rust-lang.github.io/rfcs/0940-hyphens-considered-harmful.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `hyphens_considered_harmful`

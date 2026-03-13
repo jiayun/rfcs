@@ -1,4 +1,4 @@
-> 本文為 [RFC 0114](../text/0114-closures.md) 的繁體中文翻譯。
+> 本文為 [RFC 0114](https://rust-lang.github.io/rfcs/0114-closures.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2014-07-29

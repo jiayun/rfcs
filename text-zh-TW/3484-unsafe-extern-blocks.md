@@ -1,4 +1,4 @@
-> 本文為 [RFC 3484](../text/3484-unsafe-extern-blocks.md) 的繁體中文翻譯。
+> 本文為 [RFC 3484](https://rust-lang.github.io/rfcs/3484-unsafe-extern-blocks.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `unsafe_extern`

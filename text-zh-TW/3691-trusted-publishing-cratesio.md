@@ -1,4 +1,4 @@
-> 本文為 [RFC 3691](../text/3691-trusted-publishing-cratesio.md) 的繁體中文翻譯。
+> 本文為 [RFC 3691](https://rust-lang.github.io/rfcs/3691-trusted-publishing-cratesio.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 # CI 發布至 crates.io 的安全性改善

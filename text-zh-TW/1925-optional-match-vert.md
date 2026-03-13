@@ -1,4 +1,4 @@
-> 本文為 [RFC 1925](../text/1925-optional-match-vert.md) 的繁體中文翻譯。
+> 本文為 [RFC 1925](https://rust-lang.github.io/rfcs/1925-optional-match-vert.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `match_vert_prefix`

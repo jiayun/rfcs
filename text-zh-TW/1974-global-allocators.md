@@ -1,4 +1,4 @@
-> 本文為 [RFC 1974](../text/1974-global-allocators.md) 的繁體中文翻譯。
+> 本文為 [RFC 1974](https://rust-lang.github.io/rfcs/1974-global-allocators.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `allocator`

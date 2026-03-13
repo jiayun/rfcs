@@ -1,4 +1,4 @@
-> 本文為 [RFC 0256](../text/0256-remove-refcounting-gc-of-t.md) 的繁體中文翻譯。
+> 本文為 [RFC 0256](https://rust-lang.github.io/rfcs/0256-remove-refcounting-gc-of-t.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-09-19

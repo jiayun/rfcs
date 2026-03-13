@@ -1,4 +1,4 @@
-> 本文為 [RFC 2523](../text/2523-cfg-path-version.md) 的繁體中文翻譯。
+> 本文為 [RFC 2523](https://rust-lang.github.io/rfcs/2523-cfg-path-version.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `cfg_version` and `cfg_accessible`

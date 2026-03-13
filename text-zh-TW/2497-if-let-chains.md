@@ -1,4 +1,4 @@
-> 本文為 [RFC 2497](../text/2497-if-let-chains.md) 的繁體中文翻譯。
+> 本文為 [RFC 2497](https://rust-lang.github.io/rfcs/2497-if-let-chains.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `let_chains_2`

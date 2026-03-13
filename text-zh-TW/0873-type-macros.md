@@ -1,4 +1,4 @@
-> 本文為 [RFC 0873](../text/0873-type-macros.md) 的繁體中文翻譯。
+> 本文為 [RFC 0873](https://rust-lang.github.io/rfcs/0873-type-macros.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: macros_in_type_positions

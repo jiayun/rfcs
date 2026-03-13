@@ -1,4 +1,4 @@
-> 本文為 [RFC 3216](../text/3216-closure-lifetime-binder.md) 的繁體中文翻譯。
+> 本文為 [RFC 3216](https://rust-lang.github.io/rfcs/3216-closure-lifetime-binder.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `closure_lifetime_binder`

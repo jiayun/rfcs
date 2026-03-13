@@ -1,4 +1,4 @@
-> 本文為 [RFC 0469](../text/0469-feature-gate-box-patterns.md) 的繁體中文翻譯。
+> 本文為 [RFC 0469](https://rust-lang.github.io/rfcs/0469-feature-gate-box-patterns.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2014-11-17

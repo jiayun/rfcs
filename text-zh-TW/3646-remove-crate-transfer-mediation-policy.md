@@ -1,4 +1,4 @@
-> 本文為 [RFC 3646](../text/3646-remove-crate-transfer-mediation-policy.md) 的繁體中文翻譯。
+> 本文為 [RFC 3646](https://rust-lang.github.io/rfcs/3646-remove-crate-transfer-mediation-policy.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `remove_crate_transfer_mediation_policy`

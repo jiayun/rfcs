@@ -1,4 +1,4 @@
-> 本文為 [RFC 3678](../text/3678-final.md) 的繁體中文翻譯。
+> 本文為 [RFC 3678](https://rust-lang.github.io/rfcs/3678-final.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `final`

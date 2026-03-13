@@ -1,4 +1,4 @@
-> 本文為 [RFC 1647](../text/1647-allow-self-in-where-clauses.md) 的繁體中文翻譯。
+> 本文為 [RFC 1647](https://rust-lang.github.io/rfcs/1647-allow-self-in-where-clauses.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `allow_self_in_where_clauses`

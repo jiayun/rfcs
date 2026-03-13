@@ -1,4 +1,4 @@
-> 本文為 [RFC 1058](../text/1058-slice-tail-redesign.md) 的繁體中文翻譯。
+> 本文為 [RFC 1058](https://rust-lang.github.io/rfcs/1058-slice-tail-redesign.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `slice_tail_redesign`

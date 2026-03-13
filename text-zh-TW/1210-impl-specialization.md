@@ -1,4 +1,4 @@
-> 本文為 [RFC 1210](../text/1210-impl-specialization.md) 的繁體中文翻譯。
+> 本文為 [RFC 1210](https://rust-lang.github.io/rfcs/1210-impl-specialization.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：specialization（特化）

@@ -1,4 +1,4 @@
-> 本文為 [RFC 2570](../text/2570-linked-list-cursors.md) 的繁體中文翻譯。
+> 本文為 [RFC 2570](https://rust-lang.github.io/rfcs/2570-linked-list-cursors.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `linked_list_cursors`

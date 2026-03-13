@@ -1,4 +1,4 @@
-> 本文為 [RFC 2797](../text/2797-project-ffi-unwind.md) 的繁體中文翻譯。
+> 本文為 [RFC 2797](https://rust-lang.github.io/rfcs/2797-project-ffi-unwind.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `project-unwind-FFI`

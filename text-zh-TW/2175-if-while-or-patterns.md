@@ -1,4 +1,4 @@
-> 本文為 [RFC 2175](../text/2175-if-while-or-patterns.md) 的繁體中文翻譯。
+> 本文為 [RFC 2175](https://rust-lang.github.io/rfcs/2175-if-while-or-patterns.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: if_while_or_patterns

@@ -1,4 +1,4 @@
-> 本文為 [RFC 1522](../text/1522-conservative-impl-trait.md) 的繁體中文翻譯。
+> 本文為 [RFC 1522](https://rust-lang.github.io/rfcs/1522-conservative-impl-trait.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：conservative_impl_trait

@@ -1,4 +1,4 @@
-> 本文為 [RFC 2565](../text/2565-formal-function-parameter-attributes.md) 的繁體中文翻譯。
+> 本文為 [RFC 2565](https://rust-lang.github.io/rfcs/2565-formal-function-parameter-attributes.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `param_attrs`

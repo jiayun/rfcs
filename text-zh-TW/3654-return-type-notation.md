@@ -1,4 +1,4 @@
-> 本文為 [RFC 3654](../text/3654-return-type-notation.md) 的繁體中文翻譯。
+> 本文為 [RFC 3654](https://rust-lang.github.io/rfcs/3654-return-type-notation.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 ## 邊界與 where 子句中的回傳型別標記法（RTN）

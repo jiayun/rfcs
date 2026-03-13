@@ -1,4 +1,4 @@
-> 本文為 [RFC 3631](../text/3631-rustdoc-cfgs-handling.md) 的繁體中文翻譯。
+> 本文為 [RFC 3631](https://rust-lang.github.io/rfcs/3631-rustdoc-cfgs-handling.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 # Rustdoc：穩定化 `doc(cfg*)` 屬性

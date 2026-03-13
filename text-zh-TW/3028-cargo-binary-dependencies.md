@@ -1,4 +1,4 @@
-> 本文為 [RFC 3028](../text/3028-cargo-binary-dependencies.md) 的繁體中文翻譯。
+> 本文為 [RFC 3028](https://rust-lang.github.io/rfcs/3028-cargo-binary-dependencies.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: (`bindeps`)

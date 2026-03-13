@@ -1,4 +1,4 @@
-> 本文為 [RFC 3697](../text/3697-declarative-attribute-macros.md) 的繁體中文翻譯。
+> 本文為 [RFC 3697](https://rust-lang.github.io/rfcs/3697-declarative-attribute-macros.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `macro_attr`

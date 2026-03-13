@@ -1,4 +1,4 @@
-> 本文為 [RFC 1682](../text/1682-field-init-shorthand.md) 的繁體中文翻譯。
+> 本文為 [RFC 1682](https://rust-lang.github.io/rfcs/1682-field-init-shorthand.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: field-init-shorthand

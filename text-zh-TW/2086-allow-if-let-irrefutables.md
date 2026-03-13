@@ -1,4 +1,4 @@
-> 本文為 [RFC 2086](../text/2086-allow-if-let-irrefutables.md) 的繁體中文翻譯。
+> 本文為 [RFC 2086](https://rust-lang.github.io/rfcs/2086-allow-if-let-irrefutables.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: allow_if_let_irrefutables

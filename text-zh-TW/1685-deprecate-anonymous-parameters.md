@@ -1,4 +1,4 @@
-> 本文為 [RFC 1685](../text/1685-deprecate-anonymous-parameters.md) 的繁體中文翻譯。
+> 本文為 [RFC 1685](https://rust-lang.github.io/rfcs/1685-deprecate-anonymous-parameters.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: deprecate_anonymous_parameters

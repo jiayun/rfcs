@@ -1,4 +1,4 @@
-> 本文為 [RFC 0109](../text/0109-remove-crate-id.md) 的繁體中文翻譯。
+> 本文為 [RFC 0109](https://rust-lang.github.io/rfcs/0109-remove-crate-id.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-06-24

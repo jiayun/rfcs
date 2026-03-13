@@ -1,4 +1,4 @@
-> 本文為 [RFC 0235](../text/0235-collections-conventions.md) 的繁體中文翻譯。
+> 本文為 [RFC 0235](https://rust-lang.github.io/rfcs/0235-collections-conventions.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-10-29

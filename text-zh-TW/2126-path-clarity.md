@@ -1,4 +1,4 @@
-> 本文為 [RFC 2126](../text/2126-path-clarity.md) 的繁體中文翻譯。
+> 本文為 [RFC 2126](https://rust-lang.github.io/rfcs/2126-path-clarity.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: TBD

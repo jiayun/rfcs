@@ -1,4 +1,4 @@
-> 本文為 [RFC 0403](../text/0403-cargo-build-command.md) 的繁體中文翻譯。
+> 本文為 [RFC 0403](https://rust-lang.github.io/rfcs/0403-cargo-build-command.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-10-30

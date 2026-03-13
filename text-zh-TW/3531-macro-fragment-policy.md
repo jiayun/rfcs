@@ -1,4 +1,4 @@
-> 本文為 [RFC 3531](../text/3531-macro-fragment-policy.md) 的繁體中文翻譯。
+> 本文為 [RFC 3531](https://rust-lang.github.io/rfcs/3531-macro-fragment-policy.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 ## 巨集匹配器片段指定符的版本政策

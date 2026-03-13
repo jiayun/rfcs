@@ -1,4 +1,4 @@
-> 本文為 [RFC 0003](../text/0003-attribute-usage.md) 的繁體中文翻譯。
+> 本文為 [RFC 0003](https://rust-lang.github.io/rfcs/0003-attribute-usage.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2012-03-20

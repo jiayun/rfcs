@@ -1,4 +1,4 @@
-> 本文為 [RFC 2795](../text/2795-format-args-implicit-identifiers.md) 的繁體中文翻譯。
+> 本文為 [RFC 2795](https://rust-lang.github.io/rfcs/2795-format-args-implicit-identifiers.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `format_args_implicits`

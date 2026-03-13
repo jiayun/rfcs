@@ -1,4 +1,4 @@
-> 本文為 [RFC 0008](../text/0008-new-intrinsics.md) 的繁體中文翻譯。
+> 本文為 [RFC 0008](https://rust-lang.github.io/rfcs/0008-new-intrinsics.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-03-14

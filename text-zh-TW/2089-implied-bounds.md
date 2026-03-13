@@ -1,4 +1,4 @@
-> 本文為 [RFC 2089](../text/2089-implied-bounds.md) 的繁體中文翻譯。
+> 本文為 [RFC 2089](https://rust-lang.github.io/rfcs/2089-implied-bounds.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `implied_bounds`

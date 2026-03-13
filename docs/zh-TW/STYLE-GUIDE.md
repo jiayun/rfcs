@@ -7,7 +7,7 @@
 每個翻譯檔案開頭必須加入以下標注：
 
 ```markdown
-> 本文為 [RFC XXXX](../text/XXXX-name.md) 的繁體中文翻譯。
+> 本文為 [RFC XXXX](https://rust-lang.github.io/rfcs/XXXX-name.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 ```
 
@@ -43,7 +43,7 @@
 
 ## 連結處理
 
-- RFC 之間的交叉引用連結保持指向英文原文 `../text/`
+- RFC 原文連結使用官方網址：`https://rust-lang.github.io/rfcs/XXXX-name.html`
 - 外部連結保持不變
 - 錨點連結（anchor link）需對應翻譯後的標題
 

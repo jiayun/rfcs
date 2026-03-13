@@ -1,4 +1,4 @@
-> 本文為 [RFC 3180](../text/3180-cargo-cli-crate-type.md) 的繁體中文翻譯。
+> 本文為 [RFC 3180](https://rust-lang.github.io/rfcs/3180-cargo-cli-crate-type.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 ## RFC：Cargo `--crate-type` CLI 引數

@@ -1,4 +1,4 @@
-> 本文為 [RFC 0953](../text/0953-op-assign.md) 的繁體中文翻譯。
+> 本文為 [RFC 0953](https://rust-lang.github.io/rfcs/0953-op-assign.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：op_assign

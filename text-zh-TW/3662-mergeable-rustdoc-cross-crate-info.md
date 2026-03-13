@@ -1,4 +1,4 @@
-> 本文為 [RFC 3662](../text/3662-mergeable-rustdoc-cross-crate-info.md) 的繁體中文翻譯。
+> 本文為 [RFC 3662](https://rust-lang.github.io/rfcs/3662-mergeable-rustdoc-cross-crate-info.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2024-06-18

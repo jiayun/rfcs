@@ -1,4 +1,4 @@
-> 本文為 [RFC 1826](../text/1826-change-doc-default-urls.md) 的繁體中文翻譯。
+> 本文為 [RFC 1826](https://rust-lang.github.io/rfcs/1826-change-doc-default-urls.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: N/A

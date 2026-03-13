@@ -1,4 +1,4 @@
-> 本文為 [RFC 3593](../text/3593-unprefixed-guarded-strings.md) 的繁體中文翻譯。
+> 本文為 [RFC 3593](https://rust-lang.github.io/rfcs/3593-unprefixed-guarded-strings.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `unprefixed_guarded_strings`

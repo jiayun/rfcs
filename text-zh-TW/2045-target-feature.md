@@ -1,4 +1,4 @@
-> 本文為 [RFC 2045](../text/2045-target-feature.md) 的繁體中文翻譯。
+> 本文為 [RFC 2045](https://rust-lang.github.io/rfcs/2045-target-feature.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `target_feature` / `cfg_target_feature` / `cfg_feature_enabled`

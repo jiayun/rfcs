@@ -1,4 +1,4 @@
-> 本文為 [RFC 1240](../text/1240-repr-packed-unsafe-ref.md) 的繁體中文翻譯。
+> 本文為 [RFC 1240](https://rust-lang.github.io/rfcs/1240-repr-packed-unsafe-ref.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: NA

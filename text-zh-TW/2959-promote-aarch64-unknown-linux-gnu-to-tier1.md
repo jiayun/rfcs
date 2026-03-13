@@ -1,4 +1,4 @@
-> 本文為 [RFC 2959](../text/2959-promote-aarch64-unknown-linux-gnu-to-tier1.md) 的繁體中文翻譯。
+> 本文為 [RFC 2959](https://rust-lang.github.io/rfcs/2959-promote-aarch64-unknown-linux-gnu-to-tier1.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `promote-aarch64-unknown-linux-gnu-to-tier-1`

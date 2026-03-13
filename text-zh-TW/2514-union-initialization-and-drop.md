@@ -1,4 +1,4 @@
-> 本文為 [RFC 2514](../text/2514-union-initialization-and-drop.md) 的繁體中文翻譯。
+> 本文為 [RFC 2514](https://rust-lang.github.io/rfcs/2514-union-initialization-and-drop.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `union_initialization_and_drop`

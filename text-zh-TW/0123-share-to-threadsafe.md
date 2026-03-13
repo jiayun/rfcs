@@ -1,4 +1,4 @@
-> 本文為 [RFC 0123](../text/0123-share-to-threadsafe.md) 的繁體中文翻譯。
+> 本文為 [RFC 0123](https://rust-lang.github.io/rfcs/0123-share-to-threadsafe.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2014-06-15

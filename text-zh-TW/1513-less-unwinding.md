@@ -1,4 +1,4 @@
-> 本文為 [RFC 1513](../text/1513-less-unwinding.md) 的繁體中文翻譯。
+> 本文為 [RFC 1513](https://rust-lang.github.io/rfcs/1513-less-unwinding.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `panic_runtime`

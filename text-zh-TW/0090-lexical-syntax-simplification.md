@@ -1,4 +1,4 @@
-> 本文為 [RFC 0090](../text/0090-lexical-syntax-simplification.md) 的繁體中文翻譯。
+> 本文為 [RFC 0090](https://rust-lang.github.io/rfcs/0090-lexical-syntax-simplification.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-05-23

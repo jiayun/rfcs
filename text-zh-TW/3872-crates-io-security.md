@@ -1,4 +1,4 @@
-> 本文為 [RFC 3872](../text/3872-crates-io-security.md) 的繁體中文翻譯。
+> 本文為 [RFC 3872](https://rust-lang.github.io/rfcs/3872-crates-io-security.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: crates-io-security

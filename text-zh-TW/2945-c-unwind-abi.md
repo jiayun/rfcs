@@ -1,4 +1,4 @@
-> 本文為 [RFC 2945](../text/2945-c-unwind-abi.md) 的繁體中文翻譯。
+> 本文為 [RFC 2945](https://rust-lang.github.io/rfcs/2945-c-unwind-abi.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：`"C-unwind" ABI`

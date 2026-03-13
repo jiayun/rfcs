@@ -1,4 +1,4 @@
-> 本文為 [RFC 1123](../text/1123-str-split-at.md) 的繁體中文翻譯。
+> 本文為 [RFC 1123](https://rust-lang.github.io/rfcs/1123-str-split-at.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `str_split_at`

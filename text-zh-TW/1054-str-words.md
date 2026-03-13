@@ -1,4 +1,4 @@
-> 本文為 [RFC 1054](../text/1054-str-words.md) 的繁體中文翻譯。
+> 本文為 [RFC 1054](https://rust-lang.github.io/rfcs/1054-str-words.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: str-words

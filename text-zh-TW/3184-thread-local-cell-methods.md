@@ -1,4 +1,4 @@
-> 本文為 [RFC 3184](../text/3184-thread-local-cell-methods.md) 的繁體中文翻譯。
+> 本文為 [RFC 3184](https://rust-lang.github.io/rfcs/3184-thread-local-cell-methods.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: thread_local_cell_methods

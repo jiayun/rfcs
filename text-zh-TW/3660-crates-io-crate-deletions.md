@@ -1,4 +1,4 @@
-> 本文為 [RFC 3660](../text/3660-crates-io-crate-deletions.md) 的繁體中文翻譯。
+> 本文為 [RFC 3660](https://rust-lang.github.io/rfcs/3660-crates-io-crate-deletions.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2024-06-20

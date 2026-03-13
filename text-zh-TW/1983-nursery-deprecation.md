@@ -1,4 +1,4 @@
-> 本文為 [RFC 1983](../text/1983-nursery-deprecation.md) 的繁體中文翻譯。
+> 本文為 [RFC 1983](https://rust-lang.github.io/rfcs/1983-nursery-deprecation.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: N/A

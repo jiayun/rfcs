@@ -1,4 +1,4 @@
-> 本文為 [RFC 3513](../text/3513-gen-blocks.md) 的繁體中文翻譯。
+> 本文為 [RFC 3513](https://rust-lang.github.io/rfcs/3513-gen-blocks.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：`gen_blocks`

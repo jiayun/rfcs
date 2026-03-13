@@ -1,4 +1,4 @@
-> 本文為 [RFC 0599](../text/0599-default-object-bound.md) 的繁體中文翻譯。
+> 本文為 [RFC 0599](https://rust-lang.github.io/rfcs/0599-default-object-bound.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2015-02-12

@@ -1,4 +1,4 @@
-> 本文為 [RFC 2116](../text/2116-alloc-me-maybe.md) 的繁體中文翻譯。
+> 本文為 [RFC 2116](https://rust-lang.github.io/rfcs/2116-alloc-me-maybe.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: fallible_collection_alloc

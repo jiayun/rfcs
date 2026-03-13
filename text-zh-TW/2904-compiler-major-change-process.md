@@ -1,4 +1,4 @@
-> 本文為 [RFC 2904](../text/2904-compiler-major-change-process.md) 的繁體中文翻譯。
+> 本文為 [RFC 2904](https://rust-lang.github.io/rfcs/2904-compiler-major-change-process.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 # 重大變更提案 RFC

@@ -1,4 +1,4 @@
-> 本文為 [RFC 1201](../text/1201-naked-fns.md) 的繁體中文翻譯。
+> 本文為 [RFC 1201](https://rust-lang.github.io/rfcs/1201-naked-fns.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `naked_fns`

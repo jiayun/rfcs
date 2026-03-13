@@ -1,4 +1,4 @@
-> 本文為 [RFC 3491](../text/3491-remove-implicit-features.md) 的繁體中文翻譯。
+> 本文為 [RFC 3491](https://rust-lang.github.io/rfcs/3491-remove-implicit-features.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `remove-implicit-feature`

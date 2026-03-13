@@ -1,4 +1,4 @@
-> 本文為 [RFC 3425](../text/3425-return-position-impl-trait-in-traits.md) 的繁體中文翻譯。
+> 本文為 [RFC 3425](https://rust-lang.github.io/rfcs/3425-return-position-impl-trait-in-traits.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：return_position_impl_trait_in_traits

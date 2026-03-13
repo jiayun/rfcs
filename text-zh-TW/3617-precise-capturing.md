@@ -1,4 +1,4 @@
-> 本文為 [RFC 3617](../text/3617-precise-capturing.md) 的繁體中文翻譯。
+> 本文為 [RFC 3617](https://rust-lang.github.io/rfcs/3617-precise-capturing.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `precise_capturing`

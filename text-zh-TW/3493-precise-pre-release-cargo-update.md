@@ -1,4 +1,4 @@
-> 本文為 [RFC 3493](../text/3493-precise-pre-release-cargo-update.md) 的繁體中文翻譯。
+> 本文為 [RFC 3493](https://rust-lang.github.io/rfcs/3493-precise-pre-release-cargo-update.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: precise-pre-release-cargo-update

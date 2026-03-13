@@ -1,4 +1,4 @@
-> 本文為 [RFC 3139](../text/3139-cargo-alternative-registry-auth.md) 的繁體中文翻譯。
+> 本文為 [RFC 3139](https://rust-lang.github.io/rfcs/3139-cargo-alternative-registry-auth.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: cargo_alternative_registry_auth

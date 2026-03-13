@@ -1,4 +1,4 @@
-> 本文為 [RFC 2033](../text/2033-experimental-coroutines.md) 的繁體中文翻譯。
+> 本文為 [RFC 2033](https://rust-lang.github.io/rfcs/2033-experimental-coroutines.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `coroutines`

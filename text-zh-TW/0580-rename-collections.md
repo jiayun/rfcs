@@ -1,4 +1,4 @@
-> 本文為 [RFC 0580](../text/0580-rename-collections.md) 的繁體中文翻譯。
+> 本文為 [RFC 0580](https://rust-lang.github.io/rfcs/0580-rename-collections.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2015-01-13

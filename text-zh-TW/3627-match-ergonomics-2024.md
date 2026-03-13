@@ -1,4 +1,4 @@
-> 本文為 [RFC 3627](../text/3627-match-ergonomics-2024.md) 的繁體中文翻譯。
+> 本文為 [RFC 3627](https://rust-lang.github.io/rfcs/3627-match-ergonomics-2024.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：`ref_pat_eat_one_layer_2024`

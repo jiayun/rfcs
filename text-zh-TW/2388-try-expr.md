@@ -1,4 +1,4 @@
-> 本文為 [RFC 2388](../text/2388-try-expr.md) 的繁體中文翻譯。
+> 本文為 [RFC 2388](https://rust-lang.github.io/rfcs/2388-try-expr.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `try_expr`

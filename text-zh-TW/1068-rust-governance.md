@@ -1,4 +1,4 @@
-> 本文為 [RFC 1068](../text/1068-rust-governance.md) 的繁體中文翻譯。
+> 本文為 [RFC 1068](https://rust-lang.github.io/rfcs/1068-rust-governance.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: 不適用

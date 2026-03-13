@@ -1,4 +1,4 @@
-> 本文為 [RFC 2696](../text/2696-debug-map-key-value.md) 的繁體中文翻譯。
+> 本文為 [RFC 2696](https://rust-lang.github.io/rfcs/2696-debug-map-key-value.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `debug_map_key_value`

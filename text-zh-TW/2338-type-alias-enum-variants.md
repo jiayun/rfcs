@@ -1,4 +1,4 @@
-> 本文為 [RFC 2338](../text/2338-type-alias-enum-variants.md) 的繁體中文翻譯。
+> 本文為 [RFC 2338](https://rust-lang.github.io/rfcs/2338-type-alias-enum-variants.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `type_alias_enum_variants`

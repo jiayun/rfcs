@@ -1,4 +1,4 @@
-> 本文為 [RFC 3559](../text/3559-rust-has-provenance.md) 的繁體中文翻譯。
+> 本文為 [RFC 3559](https://rust-lang.github.io/rfcs/3559-rust-has-provenance.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: rust_has_provenance

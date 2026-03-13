@@ -1,4 +1,4 @@
-> 本文為 [RFC 0769](../text/0769-sound-generic-drop.md) 的繁體中文翻譯。
+> 本文為 [RFC 0769](https://rust-lang.github.io/rfcs/0769-sound-generic-drop.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2013-08-29

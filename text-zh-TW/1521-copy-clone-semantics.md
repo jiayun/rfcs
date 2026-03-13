@@ -1,4 +1,4 @@
-> 本文為 [RFC 1521](../text/1521-copy-clone-semantics.md) 的繁體中文翻譯。
+> 本文為 [RFC 1521](https://rust-lang.github.io/rfcs/1521-copy-clone-semantics.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: N/A

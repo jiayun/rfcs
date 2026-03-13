@@ -1,4 +1,4 @@
-> 本文為 [RFC 2359](../text/2359-subslice-pattern-syntax.md) 的繁體中文翻譯。
+> 本文為 [RFC 2359](https://rust-lang.github.io/rfcs/2359-subslice-pattern-syntax.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `slice_patterns`

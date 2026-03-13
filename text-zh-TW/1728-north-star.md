@@ -1,4 +1,4 @@
-> 本文為 [RFC 1728](../text/1728-north-star.md) 的繁體中文翻譯。
+> 本文為 [RFC 1728](https://rust-lang.github.io/rfcs/1728-north-star.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: north_star

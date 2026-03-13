@@ -1,4 +1,4 @@
-> 本文為 [RFC 2043](../text/2043-is-aligned-intrinsic.md) 的繁體中文翻譯。
+> 本文為 [RFC 2043](https://rust-lang.github.io/rfcs/2043-is-aligned-intrinsic.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: align_to_intrinsic

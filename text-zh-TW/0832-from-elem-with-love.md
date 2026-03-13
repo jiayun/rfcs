@@ -1,4 +1,4 @@
-> 本文為 [RFC 0832](../text/0832-from-elem-with-love.md) 的繁體中文翻譯。
+> 本文為 [RFC 0832](https://rust-lang.github.io/rfcs/0832-from-elem-with-love.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: 直接進入穩定版，因為此 RFC 修改的是一個穩定的巨集

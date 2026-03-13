@@ -1,4 +1,4 @@
-> 本文為 [RFC 1574](../text/1574-more-api-documentation-conventions.md) 的繁體中文翻譯。
+> 本文為 [RFC 1574](https://rust-lang.github.io/rfcs/1574-more-api-documentation-conventions.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: More API Documentation Conventions

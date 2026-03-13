@@ -1,4 +1,4 @@
-> 本文為 [RFC 3463](../text/3463-crates-io-policy-update.md) 的繁體中文翻譯。
+> 本文為 [RFC 3463](https://rust-lang.github.io/rfcs/3463-crates-io-policy-update.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2023-07-24

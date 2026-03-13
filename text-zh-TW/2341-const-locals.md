@@ -1,4 +1,4 @@
-> 本文為 [RFC 2341](../text/2341-const-locals.md) 的繁體中文翻譯。
+> 本文為 [RFC 2341](https://rust-lang.github.io/rfcs/2341-const-locals.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `const_locals`

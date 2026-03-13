@@ -69,9 +69,6 @@ def check_markdown_links(filepath):
             continue
         # Check relative links
         resolved = filepath.parent / url
-        # Don't check cross-references to text/ as they may be valid
-        if '../text/' in url:
-            continue
         if not resolved.exists() and VERBOSE:
             issues.append(f'{filepath}: potentially broken link to {url}')
 

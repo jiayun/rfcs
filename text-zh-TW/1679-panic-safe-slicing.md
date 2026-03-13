@@ -1,4 +1,4 @@
-> 本文為 [RFC 1679](../text/1679-panic-safe-slicing.md) 的繁體中文翻譯。
+> 本文為 [RFC 1679](https://rust-lang.github.io/rfcs/1679-panic-safe-slicing.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `panic_safe_slicing`

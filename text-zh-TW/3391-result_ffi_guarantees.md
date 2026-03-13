@@ -1,4 +1,4 @@
-> 本文為 [RFC 3391](../text/3391-result_ffi_guarantees.md) 的繁體中文翻譯。
+> 本文為 [RFC 3391](https://rust-lang.github.io/rfcs/3391-result_ffi_guarantees.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 ## RFC: result_ffi_guarantees

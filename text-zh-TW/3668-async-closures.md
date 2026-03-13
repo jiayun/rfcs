@@ -1,4 +1,4 @@
-> 本文為 [RFC 3668](../text/3668-async-closures.md) 的繁體中文翻譯。
+> 本文為 [RFC 3668](https://rust-lang.github.io/rfcs/3668-async-closures.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：`async_closure`[^rework][^plural]

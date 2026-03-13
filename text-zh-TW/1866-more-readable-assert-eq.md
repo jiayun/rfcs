@@ -1,4 +1,4 @@
-> 本文為 [RFC 1866](../text/1866-more-readable-assert-eq.md) 的繁體中文翻譯。
+> 本文為 [RFC 1866](https://rust-lang.github.io/rfcs/1866-more-readable-assert-eq.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: more-readable-assert-eq

@@ -1,4 +1,4 @@
-> 本文為 [RFC 1951](../text/1951-expand-impl-trait.md) 的繁體中文翻譯。
+> 本文為 [RFC 1951](https://rust-lang.github.io/rfcs/1951-expand-impl-trait.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: expanded_impl_trait

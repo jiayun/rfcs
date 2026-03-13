@@ -1,4 +1,4 @@
-> 本文為 [RFC 2521](../text/2521-c_void-reunification.md) 的繁體中文翻譯。
+> 本文為 [RFC 2521](https://rust-lang.github.io/rfcs/2521-c_void-reunification.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `c_void_reunification`

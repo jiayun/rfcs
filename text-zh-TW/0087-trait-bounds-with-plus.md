@@ -1,4 +1,4 @@
-> 本文為 [RFC 0087](../text/0087-trait-bounds-with-plus.md) 的繁體中文翻譯。
+> 本文為 [RFC 0087](https://rust-lang.github.io/rfcs/0087-trait-bounds-with-plus.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2014-05-22

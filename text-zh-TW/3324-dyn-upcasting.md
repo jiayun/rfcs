@@ -1,4 +1,4 @@
-> 本文為 [RFC 3324](../text/3324-dyn-upcasting.md) 的繁體中文翻譯。
+> 本文為 [RFC 3324](https://rust-lang.github.io/rfcs/3324-dyn-upcasting.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：`trait_upcasting`

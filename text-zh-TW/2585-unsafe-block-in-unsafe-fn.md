@@ -1,4 +1,4 @@
-> 本文為 [RFC 2585](../text/2585-unsafe-block-in-unsafe-fn.md) 的繁體中文翻譯。
+> 本文為 [RFC 2585](https://rust-lang.github.io/rfcs/2585-unsafe-block-in-unsafe-fn.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `unsafe_block_in_unsafe_fn`

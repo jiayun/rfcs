@@ -1,4 +1,4 @@
-> 本文為 [RFC 2056](../text/2056-allow-trivial-where-clause-constraints.md) 的繁體中文翻譯。
+> 本文為 [RFC 2056](https://rust-lang.github.io/rfcs/2056-allow-trivial-where-clause-constraints.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `allow_trivial_constraints`

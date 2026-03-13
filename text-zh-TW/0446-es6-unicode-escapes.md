@@ -1,4 +1,4 @@
-> 本文為 [RFC 0446](../text/0446-es6-unicode-escapes.md) 的繁體中文翻譯。
+> 本文為 [RFC 0446](https://rust-lang.github.io/rfcs/0446-es6-unicode-escapes.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-11-05

@@ -1,4 +1,4 @@
-> 本文為 [RFC 0459](../text/0459-disallow-shadowing.md) 的繁體中文翻譯。
+> 本文為 [RFC 0459](https://rust-lang.github.io/rfcs/0459-disallow-shadowing.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-11-29

@@ -1,4 +1,4 @@
-> 本文為 [RFC 0556](../text/0556-raw-lifetime.md) 的繁體中文翻譯。
+> 本文為 [RFC 0556](https://rust-lang.github.io/rfcs/0556-raw-lifetime.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2015-01-06

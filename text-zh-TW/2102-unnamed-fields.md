@@ -1,4 +1,4 @@
-> 本文為 [RFC 2102](../text/2102-unnamed-fields.md) 的繁體中文翻譯。
+> 本文為 [RFC 2102](https://rust-lang.github.io/rfcs/2102-unnamed-fields.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `unnamed_fields`

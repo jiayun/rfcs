@@ -1,4 +1,4 @@
-> 本文為 [RFC 2298](../text/2298-macro-at-most-once-rep.md) 的繁體中文翻譯。
+> 本文為 [RFC 2298](https://rust-lang.github.io/rfcs/2298-macro-at-most-once-rep.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `macro-at-most-once-rep`

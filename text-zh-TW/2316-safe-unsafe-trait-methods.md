@@ -1,4 +1,4 @@
-> 本文為 [RFC 2316](../text/2316-safe-unsafe-trait-methods.md) 的繁體中文翻譯。
+> 本文為 [RFC 2316](https://rust-lang.github.io/rfcs/2316-safe-unsafe-trait-methods.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: safe_unsafe_trait_methods

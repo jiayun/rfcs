@@ -1,4 +1,4 @@
-> 本文為 [RFC 3327](../text/3327-lang-team-advisors.md) 的繁體中文翻譯。
+> 本文為 [RFC 3327](https://rust-lang.github.io/rfcs/3327-lang-team-advisors.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 ---

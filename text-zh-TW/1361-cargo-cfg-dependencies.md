@@ -1,4 +1,4 @@
-> 本文為 [RFC 1361](../text/1361-cargo-cfg-dependencies.md) 的繁體中文翻譯。
+> 本文為 [RFC 1361](https://rust-lang.github.io/rfcs/1361-cargo-cfg-dependencies.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: N/A

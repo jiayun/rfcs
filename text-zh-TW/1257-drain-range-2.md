@@ -1,4 +1,4 @@
-> 本文為 [RFC 1257](../text/1257-drain-range-2.md) 的繁體中文翻譯。
+> 本文為 [RFC 1257](https://rust-lang.github.io/rfcs/1257-drain-range-2.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: drain-range

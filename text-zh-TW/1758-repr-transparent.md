@@ -1,4 +1,4 @@
-> 本文為 [RFC 1758](../text/1758-repr-transparent.md) 的繁體中文翻譯。
+> 本文為 [RFC 1758](https://rust-lang.github.io/rfcs/1758-repr-transparent.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `repr_transparent`

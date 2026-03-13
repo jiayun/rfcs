@@ -1,4 +1,4 @@
-> 本文為 [RFC 2133](../text/2133-all-the-clones.md) 的繁體中文翻譯。
+> 本文為 [RFC 2133](https://rust-lang.github.io/rfcs/2133-all-the-clones.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `all_the_clones`

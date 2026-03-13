@@ -1,4 +1,4 @@
-> 本文為 [RFC 1498](../text/1498-ipv6addr-octets.md) 的繁體中文翻譯。
+> 本文為 [RFC 1498](https://rust-lang.github.io/rfcs/1498-ipv6addr-octets.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `ipaddr_octet_arrays`

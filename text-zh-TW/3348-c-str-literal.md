@@ -1,4 +1,4 @@
-> 本文為 [RFC 3348](../text/3348-c-str-literal.md) 的繁體中文翻譯。
+> 本文為 [RFC 3348](https://rust-lang.github.io/rfcs/3348-c-str-literal.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `c_str_literal`

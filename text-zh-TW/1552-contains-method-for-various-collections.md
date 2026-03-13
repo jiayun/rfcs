@@ -1,4 +1,4 @@
-> 本文為 [RFC 1552](../text/1552-contains-method-for-various-collections.md) 的繁體中文翻譯。
+> 本文為 [RFC 1552](https://rust-lang.github.io/rfcs/1552-contains-method-for-various-collections.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `contains_method_for_various_collections`

@@ -1,4 +1,4 @@
-> 本文為 [RFC 0107](../text/0107-pattern-guards-with-bind-by-move.md) 的繁體中文翻譯。
+> 本文為 [RFC 0107](https://rust-lang.github.io/rfcs/0107-pattern-guards-with-bind-by-move.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2014-06-05

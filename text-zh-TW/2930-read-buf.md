@@ -1,4 +1,4 @@
-> 本文為 [RFC 2930](../text/2930-read-buf.md) 的繁體中文翻譯。
+> 本文為 [RFC 2930](https://rust-lang.github.io/rfcs/2930-read-buf.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: read_buf

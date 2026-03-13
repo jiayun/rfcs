@@ -1,4 +1,4 @@
-> 本文為 [RFC 0179](../text/0179-and-mut-patterns.md) 的繁體中文翻譯。
+> 本文為 [RFC 0179](https://rust-lang.github.io/rfcs/0179-and-mut-patterns.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 23-07-2014

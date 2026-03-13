@@ -1,4 +1,4 @@
-> 本文為 [RFC 2912](../text/2912-rust-analyzer.md) 的繁體中文翻譯。
+> 本文為 [RFC 2912](https://rust-lang.github.io/rfcs/2912-rust-analyzer.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: (fill me in with a unique ident, `my_awesome_feature`)

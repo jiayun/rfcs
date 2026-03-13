@@ -1,4 +1,4 @@
-> 本文為 [RFC 3058](../text/3058-try-trait-v2.md) 的繁體中文翻譯。
+> 本文為 [RFC 3058](https://rust-lang.github.io/rfcs/3058-try-trait-v2.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: try_trait_v2

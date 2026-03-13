@@ -1,4 +1,4 @@
-> 本文為 [RFC 0445](../text/0445-extension-trait-conventions.md) 的繁體中文翻譯。
+> 本文為 [RFC 0445](https://rust-lang.github.io/rfcs/0445-extension-trait-conventions.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2014-11-05

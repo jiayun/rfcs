@@ -1,4 +1,4 @@
-> 本文為 [RFC 3624](../text/3624-supertrait-item-shadowing-v2.md) 的繁體中文翻譯。
+> 本文為 [RFC 3624](https://rust-lang.github.io/rfcs/3624-supertrait-item-shadowing-v2.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `supertrait_item_shadowing`

@@ -1,4 +1,4 @@
-> 本文為 [RFC 1358](../text/1358-repr-align.md) 的繁體中文翻譯。
+> 本文為 [RFC 1358](https://rust-lang.github.io/rfcs/1358-repr-align.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `repr_align`

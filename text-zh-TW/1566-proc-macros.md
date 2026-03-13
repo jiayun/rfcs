@@ -1,4 +1,4 @@
-> 本文為 [RFC 1566](../text/1566-proc-macros.md) 的繁體中文翻譯。
+> 本文為 [RFC 1566](https://rust-lang.github.io/rfcs/1566-proc-macros.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：procedural_macros

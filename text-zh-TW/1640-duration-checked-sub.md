@@ -1,4 +1,4 @@
-> 本文為 [RFC 1640](../text/1640-duration-checked-sub.md) 的繁體中文翻譯。
+> 本文為 [RFC 1640](https://rust-lang.github.io/rfcs/1640-duration-checked-sub.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `duration_checked`

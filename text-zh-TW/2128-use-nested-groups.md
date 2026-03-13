@@ -1,4 +1,4 @@
-> 本文為 [RFC 2128](../text/2128-use-nested-groups.md) 的繁體中文翻譯。
+> 本文為 [RFC 2128](https://rust-lang.github.io/rfcs/2128-use-nested-groups.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: use_nested_groups

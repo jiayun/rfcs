@@ -1,4 +1,4 @@
-> 本文為 [RFC 3307](../text/3307-de-rfc-type-ascription.md) 的繁體中文翻譯。
+> 本文為 [RFC 3307](https://rust-lang.github.io/rfcs/3307-de-rfc-type-ascription.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `ascription`

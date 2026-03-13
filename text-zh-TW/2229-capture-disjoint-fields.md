@@ -1,4 +1,4 @@
-> 本文為 [RFC 2229](../text/2229-capture-disjoint-fields.md) 的繁體中文翻譯。
+> 本文為 [RFC 2229](https://rust-lang.github.io/rfcs/2229-capture-disjoint-fields.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `capture_disjoint_fields`

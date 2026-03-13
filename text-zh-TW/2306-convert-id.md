@@ -1,4 +1,4 @@
-> 本文為 [RFC 2306](../text/2306-convert-id.md) 的繁體中文翻譯。
+> 本文為 [RFC 2306](https://rust-lang.github.io/rfcs/2306-convert-id.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `convert_identity`

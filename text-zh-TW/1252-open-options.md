@@ -1,4 +1,4 @@
-> 本文為 [RFC 1252](../text/1252-open-options.md) 的繁體中文翻譯。
+> 本文為 [RFC 1252](https://rust-lang.github.io/rfcs/1252-open-options.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `expand_open_options`

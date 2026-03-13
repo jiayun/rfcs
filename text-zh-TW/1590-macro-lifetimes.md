@@ -1,4 +1,4 @@
-> 本文為 [RFC 1590](../text/1590-macro-lifetimes.md) 的繁體中文翻譯。
+> 本文為 [RFC 1590](https://rust-lang.github.io/rfcs/1590-macro-lifetimes.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：允許將 `lifetime` 指定符傳遞給巨集

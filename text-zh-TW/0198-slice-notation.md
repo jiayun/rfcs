@@ -1,4 +1,4 @@
-> 本文為 [RFC 0198](../text/0198-slice-notation.md) 的繁體中文翻譯。
+> 本文為 [RFC 0198](https://rust-lang.github.io/rfcs/0198-slice-notation.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-09-11

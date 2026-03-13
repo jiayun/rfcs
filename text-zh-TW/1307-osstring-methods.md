@@ -1,4 +1,4 @@
-> 本文為 [RFC 1307](../text/1307-osstring-methods.md) 的繁體中文翻譯。
+> 本文為 [RFC 1307](https://rust-lang.github.io/rfcs/1307-osstring-methods.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `osstring_simple_functions`

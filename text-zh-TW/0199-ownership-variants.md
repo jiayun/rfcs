@@ -1,4 +1,4 @@
-> 本文為 [RFC 0199](../text/0199-ownership-variants.md) 的繁體中文翻譯。
+> 本文為 [RFC 0199](https://rust-lang.github.io/rfcs/0199-ownership-variants.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2014-08-28

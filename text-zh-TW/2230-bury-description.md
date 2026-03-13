@@ -1,4 +1,4 @@
-> 本文為 [RFC 2230](../text/2230-bury-description.md) 的繁體中文翻譯。
+> 本文為 [RFC 2230](https://rust-lang.github.io/rfcs/2230-bury-description.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: optional_error_description

@@ -1,4 +1,4 @@
-> 本文為 [RFC 1331](../text/1331-grammar-is-canonical.md) 的繁體中文翻譯。
+> 本文為 [RFC 1331](https://rust-lang.github.io/rfcs/1331-grammar-is-canonical.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: grammar

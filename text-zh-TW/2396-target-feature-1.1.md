@@ -1,4 +1,4 @@
-> 本文為 [RFC 2396](../text/2396-target-feature-1.1.md) 的繁體中文翻譯。
+> 本文為 [RFC 2396](https://rust-lang.github.io/rfcs/2396-target-feature-1.1.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `#[target_feature]` 1.1

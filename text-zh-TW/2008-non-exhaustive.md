@@ -1,4 +1,4 @@
-> 本文為 [RFC 2008](../text/2008-non-exhaustive.md) 的繁體中文翻譯。
+> 本文為 [RFC 2008](https://rust-lang.github.io/rfcs/2008-non-exhaustive.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：non_exhaustive

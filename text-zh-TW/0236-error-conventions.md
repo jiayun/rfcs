@@ -1,4 +1,4 @@
-> 本文為 [RFC 0236](../text/0236-error-conventions.md) 的繁體中文翻譯。
+> 本文為 [RFC 0236](https://rust-lang.github.io/rfcs/0236-error-conventions.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2014-10-30

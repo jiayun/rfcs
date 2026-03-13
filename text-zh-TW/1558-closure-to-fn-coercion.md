@@ -1,4 +1,4 @@
-> 本文為 [RFC 1558](../text/1558-closure-to-fn-coercion.md) 的繁體中文翻譯。
+> 本文為 [RFC 1558](https://rust-lang.github.io/rfcs/1558-closure-to-fn-coercion.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: closure_to_fn_coercion

@@ -1,4 +1,4 @@
-> 本文為 [RFC 2700](../text/2700-associated-constants-on-ints.md) 的繁體中文翻譯。
+> 本文為 [RFC 2700](https://rust-lang.github.io/rfcs/2700-associated-constants-on-ints.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `assoc_int_consts`

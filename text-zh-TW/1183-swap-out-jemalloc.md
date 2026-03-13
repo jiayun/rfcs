@@ -1,4 +1,4 @@
-> 本文為 [RFC 1183](../text/1183-swap-out-jemalloc.md) 的繁體中文翻譯。
+> 本文為 [RFC 1183](https://rust-lang.github.io/rfcs/1183-swap-out-jemalloc.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `allocator`

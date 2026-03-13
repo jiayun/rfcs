@@ -1,4 +1,4 @@
-> 本文為 [RFC 0520](../text/0520-new-array-repeat-syntax.md) 的繁體中文翻譯。
+> 本文為 [RFC 0520](https://rust-lang.github.io/rfcs/0520-new-array-repeat-syntax.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-12-13

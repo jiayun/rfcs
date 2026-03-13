@@ -1,4 +1,4 @@
-> 本文為 [RFC 2383](../text/2383-lint-reasons.md) 的繁體中文翻譯。
+> 本文為 [RFC 2383](https://rust-lang.github.io/rfcs/2383-lint-reasons.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `lint_reasons`

@@ -1,4 +1,4 @@
-> 本文為 [RFC 0385](../text/0385-module-system-cleanup.md) 的繁體中文翻譯。
+> 本文為 [RFC 0385](https://rust-lang.github.io/rfcs/0385-module-system-cleanup.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 # 模組系統清理

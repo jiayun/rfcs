@@ -1,4 +1,4 @@
-> 本文為 [RFC 1644](../text/1644-default-and-expanded-rustc-errors.md) 的繁體中文翻譯。
+> 本文為 [RFC 1644](https://rust-lang.github.io/rfcs/1644-default-and-expanded-rustc-errors.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `default_and_expanded_errors_for_rustc`

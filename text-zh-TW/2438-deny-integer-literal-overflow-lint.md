@@ -1,4 +1,4 @@
-> 本文為 [RFC 2438](../text/2438-deny-integer-literal-overflow-lint.md) 的繁體中文翻譯。
+> 本文為 [RFC 2438](https://rust-lang.github.io/rfcs/2438-deny-integer-literal-overflow-lint.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `deny_integer_literal_overflow_lint`

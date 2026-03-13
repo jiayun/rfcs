@@ -1,4 +1,4 @@
-> 本文為 [RFC 0532](../text/0532-self-in-use.md) 的繁體中文翻譯。
+> 本文為 [RFC 0532](https://rust-lang.github.io/rfcs/0532-self-in-use.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2014-12-19

@@ -1,4 +1,4 @@
-> 本文為 [RFC 0071](../text/0071-const-block-expr.md) 的繁體中文翻譯。
+> 本文為 [RFC 0071](https://rust-lang.github.io/rfcs/0071-const-block-expr.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-05-07

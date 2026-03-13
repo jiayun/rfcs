@@ -1,4 +1,4 @@
-> 本文為 [RFC 2166](../text/2166-impl-only-use.md) 的繁體中文翻譯。
+> 本文為 [RFC 2166](https://rust-lang.github.io/rfcs/2166-impl-only-use.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: impl-only-use

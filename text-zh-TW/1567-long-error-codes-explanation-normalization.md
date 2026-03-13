@@ -1,4 +1,4 @@
-> 本文為 [RFC 1567](../text/1567-long-error-codes-explanation-normalization.md) 的繁體中文翻譯。
+> 本文為 [RFC 1567](https://rust-lang.github.io/rfcs/1567-long-error-codes-explanation-normalization.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2016-01-04

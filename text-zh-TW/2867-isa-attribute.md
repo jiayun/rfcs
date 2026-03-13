@@ -1,4 +1,4 @@
-> 本文為 [RFC 2867](../text/2867-isa-attribute.md) 的繁體中文翻譯。
+> 本文為 [RFC 2867](https://rust-lang.github.io/rfcs/2867-isa-attribute.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: isa_attribute

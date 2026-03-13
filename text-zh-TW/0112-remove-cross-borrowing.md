@@ -1,4 +1,4 @@
-> 本文為 [RFC 0112](../text/0112-remove-cross-borrowing.md) 的繁體中文翻譯。
+> 本文為 [RFC 0112](https://rust-lang.github.io/rfcs/0112-remove-cross-borrowing.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2014-06-09

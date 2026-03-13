@@ -1,4 +1,4 @@
-> 本文為 [RFC 2872](../text/2872-github-access-policy.md) 的繁體中文翻譯。
+> 本文為 [RFC 2872](https://rust-lang.github.io/rfcs/2872-github-access-policy.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: rust-lang_github_org_access_policy

@@ -1,4 +1,4 @@
-> 本文為 [RFC 3338](../text/3338-style-evolution.md) 的繁體中文翻譯。
+> 本文為 [RFC 3338](https://rust-lang.github.io/rfcs/3338-style-evolution.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: style-evolution

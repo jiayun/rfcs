@@ -1,4 +1,4 @@
-> 本文為 [RFC 0116](../text/0116-no-module-shadowing.md) 的繁體中文翻譯。
+> 本文為 [RFC 0116](https://rust-lang.github.io/rfcs/0116-no-module-shadowing.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-06-12

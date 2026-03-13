@@ -1,4 +1,4 @@
-> 本文為 [RFC 3007](../text/3007-panic-plan.md) 的繁體中文翻譯。
+> 本文為 [RFC 3007](https://rust-lang.github.io/rfcs/3007-panic-plan.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2020-10-25

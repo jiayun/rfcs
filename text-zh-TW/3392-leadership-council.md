@@ -1,4 +1,4 @@
-> 本文為 [RFC 3392](../text/3392-leadership-council.md) 的繁體中文翻譯。
+> 本文為 [RFC 3392](https://rust-lang.github.io/rfcs/3392-leadership-council.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: leadership-council

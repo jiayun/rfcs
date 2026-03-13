@@ -1,4 +1,4 @@
-> 本文為 [RFC 2103](../text/2103-tool-attributes.md) 的繁體中文翻譯。
+> 本文為 [RFC 2103](https://rust-lang.github.io/rfcs/2103-tool-attributes.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: tool_attributes, tool_lints

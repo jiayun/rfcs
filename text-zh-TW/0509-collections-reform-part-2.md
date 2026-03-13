@@ -1,4 +1,4 @@
-> 本文為 [RFC 0509](../text/0509-collections-reform-part-2.md) 的繁體中文翻譯。
+> 本文為 [RFC 0509](https://rust-lang.github.io/rfcs/0509-collections-reform-part-2.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-12-18

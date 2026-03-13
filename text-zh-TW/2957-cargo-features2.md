@@ -1,4 +1,4 @@
-> 本文為 [RFC 2957](../text/2957-cargo-features2.md) 的繁體中文翻譯。
+> 本文為 [RFC 2957](https://rust-lang.github.io/rfcs/2957-cargo-features2.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `cargo-features2`

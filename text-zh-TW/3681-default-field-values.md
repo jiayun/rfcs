@@ -1,4 +1,4 @@
-> 本文為 [RFC 3681](../text/3681-default-field-values.md) 的繁體中文翻譯。
+> 本文為 [RFC 3681](https://rust-lang.github.io/rfcs/3681-default-field-values.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：`default_field_values`

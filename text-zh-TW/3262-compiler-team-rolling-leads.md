@@ -1,4 +1,4 @@
-> 本文為 [RFC 3262](../text/3262-compiler-team-rolling-leads.md) 的繁體中文翻譯。
+> 本文為 [RFC 3262](https://rust-lang.github.io/rfcs/3262-compiler-team-rolling-leads.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: n/a

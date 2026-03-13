@@ -1,4 +1,4 @@
-> 本文為 [RFC 3873](../text/3873-build-std-context.md) 的繁體中文翻譯。
+> 本文為 [RFC 3873](https://rust-lang.github.io/rfcs/3873-build-std-context.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `build-std-context`

@@ -1,4 +1,4 @@
-> 本文為 [RFC 0214](../text/0214-while-let.md) 的繁體中文翻譯。
+> 本文為 [RFC 0214](https://rust-lang.github.io/rfcs/0214-while-let.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2014-08-27

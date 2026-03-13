@@ -1,4 +1,4 @@
-> 本文為 [RFC 1542](../text/1542-try-from.md) 的繁體中文翻譯。
+> 本文為 [RFC 1542](https://rust-lang.github.io/rfcs/1542-try-from.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `try_from`

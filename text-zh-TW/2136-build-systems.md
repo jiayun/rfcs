@@ -1,4 +1,4 @@
-> 本文為 [RFC 2136](../text/2136-build-systems.md) 的繁體中文翻譯。
+> 本文為 [RFC 2136](https://rust-lang.github.io/rfcs/2136-build-systems.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: N/A

@@ -1,4 +1,4 @@
-> 本文為 [RFC 3231](../text/3231-cargo-asymmetric-tokens.md) 的繁體中文翻譯。
+> 本文為 [RFC 3231](https://rust-lang.github.io/rfcs/3231-cargo-asymmetric-tokens.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `cargo_asymmetric_tokens`

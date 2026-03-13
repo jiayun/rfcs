@@ -1,4 +1,4 @@
-> 本文為 [RFC 2920](../text/2920-inline-const.md) 的繁體中文翻譯。
+> 本文為 [RFC 2920](https://rust-lang.github.io/rfcs/2920-inline-const.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `inline_const`

@@ -1,4 +1,4 @@
-> 本文為 [RFC 3558](../text/3558-libtest-json.md) 的繁體中文翻譯。
+> 本文為 [RFC 3558](https://rust-lang.github.io/rfcs/3558-libtest-json.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `libtest-json`

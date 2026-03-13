@@ -1,4 +1,4 @@
-> 本文為 [RFC 2856](../text/2856-project-groups.md) 的繁體中文翻譯。
+> 本文為 [RFC 2856](https://rust-lang.github.io/rfcs/2856-project-groups.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2015-05-21

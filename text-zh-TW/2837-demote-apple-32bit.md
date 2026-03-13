@@ -1,4 +1,4 @@
-> 本文為 [RFC 2837](../text/2837-demote-apple-32bit.md) 的繁體中文翻譯。
+> 本文為 [RFC 2837](https://rust-lang.github.io/rfcs/2837-demote-apple-32bit.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `demote_apple_32bit`

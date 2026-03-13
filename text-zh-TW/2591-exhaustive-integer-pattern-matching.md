@@ -1,4 +1,4 @@
-> 本文為 [RFC 2591](../text/2591-exhaustive-integer-pattern-matching.md) 的繁體中文翻譯。
+> 本文為 [RFC 2591](https://rust-lang.github.io/rfcs/2591-exhaustive-integer-pattern-matching.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `exhaustive_integer_patterns`

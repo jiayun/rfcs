@@ -1,4 +1,4 @@
-> 本文為 [RFC 0213](../text/0213-defaulted-type-params.md) 的繁體中文翻譯。
+> 本文為 [RFC 0213](https://rust-lang.github.io/rfcs/0213-defaulted-type-params.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2015-02-04

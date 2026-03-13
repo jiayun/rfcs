@@ -1,4 +1,4 @@
-> 本文為 [RFC 0069](../text/0069-ascii-literals.md) 的繁體中文翻譯。
+> 本文為 [RFC 0069](https://rust-lang.github.io/rfcs/0069-ascii-literals.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-05-05

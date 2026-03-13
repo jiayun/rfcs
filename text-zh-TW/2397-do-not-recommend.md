@@ -1,4 +1,4 @@
-> 本文為 [RFC 2397](../text/2397-do-not-recommend.md) 的繁體中文翻譯。
+> 本文為 [RFC 2397](https://rust-lang.github.io/rfcs/2397-do-not-recommend.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `do_not_recommend`

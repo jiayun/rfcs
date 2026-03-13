@@ -1,4 +1,4 @@
-> 本文為 [RFC 2965](../text/2965-project-error-handling.md) 的繁體中文翻譯。
+> 本文為 [RFC 2965](https://rust-lang.github.io/rfcs/2965-project-error-handling.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: error_handling_project_group

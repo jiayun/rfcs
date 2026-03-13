@@ -1,4 +1,4 @@
-> 本文為 [RFC 0921](../text/0921-entry_v3.md) 的繁體中文翻譯。
+> 本文為 [RFC 0921](https://rust-lang.github.io/rfcs/0921-entry_v3.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: entry_v3

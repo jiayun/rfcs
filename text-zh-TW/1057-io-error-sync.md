@@ -1,4 +1,4 @@
-> 本文為 [RFC 1057](../text/1057-io-error-sync.md) 的繁體中文翻譯。
+> 本文為 [RFC 1057](https://rust-lang.github.io/rfcs/1057-io-error-sync.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `io_error_sync`

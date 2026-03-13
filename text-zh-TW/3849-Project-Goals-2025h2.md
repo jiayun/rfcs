@@ -1,4 +1,4 @@
-> 本文為 [RFC 3849](../text/3849-Project-Goals-2025h2.md) 的繁體中文翻譯。
+> 本文為 [RFC 3849](https://rust-lang.github.io/rfcs/3849-Project-Goals-2025h2.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: N/A

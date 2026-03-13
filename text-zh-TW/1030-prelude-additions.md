@@ -1,4 +1,4 @@
-> 本文為 [RFC 1030](../text/1030-prelude-additions.md) 的繁體中文翻譯。
+> 本文為 [RFC 1030](https://rust-lang.github.io/rfcs/1030-prelude-additions.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: NA

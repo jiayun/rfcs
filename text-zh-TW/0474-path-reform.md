@@ -1,4 +1,4 @@
-> 本文為 [RFC 0474](../text/0474-path-reform.md) 的繁體中文翻譯。
+> 本文為 [RFC 0474](https://rust-lang.github.io/rfcs/0474-path-reform.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 開始日期：2014-11-12

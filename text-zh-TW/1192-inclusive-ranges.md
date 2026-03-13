@@ -1,4 +1,4 @@
-> 本文為 [RFC 1192](../text/1192-inclusive-ranges.md) 的繁體中文翻譯。
+> 本文為 [RFC 1192](https://rust-lang.github.io/rfcs/1192-inclusive-ranges.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: inclusive_range_syntax

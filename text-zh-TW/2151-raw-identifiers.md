@@ -1,4 +1,4 @@
-> 本文為 [RFC 2151](../text/2151-raw-identifiers.md) 的繁體中文翻譯。
+> 本文為 [RFC 2151](https://rust-lang.github.io/rfcs/2151-raw-identifiers.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `raw_identifiers`

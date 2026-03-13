@@ -1,4 +1,4 @@
-> 本文為 [RFC 0504](../text/0504-show-stabilization.md) 的繁體中文翻譯。
+> 本文為 [RFC 0504](https://rust-lang.github.io/rfcs/0504-show-stabilization.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-12-19

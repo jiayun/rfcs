@@ -1,4 +1,4 @@
-> 本文為 [RFC 1414](../text/1414-rvalue_static_promotion.md) 的繁體中文翻譯。
+> 本文為 [RFC 1414](https://rust-lang.github.io/rfcs/1414-rvalue_static_promotion.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: rvalue_static_promotion

@@ -1,4 +1,4 @@
-> 本文為 [RFC 0968](../text/0968-closure-return-type-syntax.md) 的繁體中文翻譯。
+> 本文為 [RFC 0968](https://rust-lang.github.io/rfcs/0968-closure-return-type-syntax.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: N/A

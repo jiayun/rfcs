@@ -1,4 +1,4 @@
-> 本文為 [RFC 3621](../text/3621-derive-smart-pointer.md) 的繁體中文翻譯。
+> 本文為 [RFC 3621](https://rust-lang.github.io/rfcs/3621-derive-smart-pointer.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `derive_smart_pointer`

@@ -1,4 +1,4 @@
-> 本文為 [RFC 2421](../text/2421-unreservations-2018.md) 的繁體中文翻譯。
+> 本文為 [RFC 2421](https://rust-lang.github.io/rfcs/2421-unreservations-2018.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `unreservations`

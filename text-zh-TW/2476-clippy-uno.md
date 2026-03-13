@@ -1,4 +1,4 @@
-> 本文為 [RFC 2476](../text/2476-clippy-uno.md) 的繁體中文翻譯。
+> 本文為 [RFC 2476](https://rust-lang.github.io/rfcs/2476-clippy-uno.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `clippy_uno`

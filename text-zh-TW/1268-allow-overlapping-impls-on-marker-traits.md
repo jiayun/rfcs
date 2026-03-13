@@ -1,4 +1,4 @@
-> 本文為 [RFC 1268](../text/1268-allow-overlapping-impls-on-marker-traits.md) 的繁體中文翻譯。
+> 本文為 [RFC 1268](https://rust-lang.github.io/rfcs/1268-allow-overlapping-impls-on-marker-traits.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `overlapping_marker_traits`

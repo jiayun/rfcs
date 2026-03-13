@@ -1,4 +1,4 @@
-> 本文為 [RFC 3503](../text/3503-frontmatter.md) 的繁體中文翻譯。
+> 本文為 [RFC 3503](https://rust-lang.github.io/rfcs/3503-frontmatter.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `frontmatter`

@@ -1,4 +1,4 @@
-> 本文為 [RFC 0447](../text/0447-no-unused-impl-parameters.md) 的繁體中文翻譯。
+> 本文為 [RFC 0447](https://rust-lang.github.io/rfcs/0447-no-unused-impl-parameters.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-11-06

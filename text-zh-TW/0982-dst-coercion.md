@@ -1,4 +1,4 @@
-> 本文為 [RFC 0982](../text/0982-dst-coercion.md) 的繁體中文翻譯。
+> 本文為 [RFC 0982](https://rust-lang.github.io/rfcs/0982-dst-coercion.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：dst_coercions

@@ -1,4 +1,4 @@
-> 本文為 [RFC 3606](../text/3606-temporary-lifetimes-in-tail-expressions.md) 的繁體中文翻譯。
+> 本文為 [RFC 3606](https://rust-lang.github.io/rfcs/3606-temporary-lifetimes-in-tail-expressions.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 ## 尾端運算式中更短的暫時值生命週期

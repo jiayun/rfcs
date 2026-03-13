@@ -1,4 +1,4 @@
-> 本文為 [RFC 3185](../text/3185-static-async-fn-in-trait.md) 的繁體中文翻譯。
+> 本文為 [RFC 3185](https://rust-lang.github.io/rfcs/3185-static-async-fn-in-trait.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 ## 特徵中的靜態 async fn

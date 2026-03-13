@@ -1,4 +1,4 @@
-> 本文為 [RFC 2947](../text/2947-crates-io-token-scopes.md) 的繁體中文翻譯。
+> 本文為 [RFC 2947](https://rust-lang.github.io/rfcs/2947-crates-io-token-scopes.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 # crates.io token scopes RFC

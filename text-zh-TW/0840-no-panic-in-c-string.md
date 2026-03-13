@@ -1,4 +1,4 @@
-> 本文為 [RFC 0840](../text/0840-no-panic-in-c-string.md) 的繁體中文翻譯。
+> 本文為 [RFC 0840](https://rust-lang.github.io/rfcs/0840-no-panic-in-c-string.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: non_panicky_cstring

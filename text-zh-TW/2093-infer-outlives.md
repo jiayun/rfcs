@@ -1,4 +1,4 @@
-> 本文為 [RFC 2093](../text/2093-infer-outlives.md) 的繁體中文翻譯。
+> 本文為 [RFC 2093](https://rust-lang.github.io/rfcs/2093-infer-outlives.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - 功能名稱：`infer_outlives`

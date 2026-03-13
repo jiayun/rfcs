@@ -1,4 +1,4 @@
-> 本文為 [RFC 1229](../text/1229-compile-time-asserts.md) 的繁體中文翻譯。
+> 本文為 [RFC 1229](https://rust-lang.github.io/rfcs/1229-compile-time-asserts.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: compile_time_asserts

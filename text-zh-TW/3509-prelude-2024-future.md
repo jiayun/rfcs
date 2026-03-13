@@ -1,4 +1,4 @@
-> 本文為 [RFC 3509](../text/3509-prelude-2024-future.md) 的繁體中文翻譯。
+> 本文為 [RFC 3509](https://rust-lang.github.io/rfcs/3509-prelude-2024-future.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `prelude_2024_future`

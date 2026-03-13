@@ -1,4 +1,4 @@
-> 本文為 [RFC 0243](../text/0243-trait-based-exception-handling.md) 的繁體中文翻譯。
+> 本文為 [RFC 0243](https://rust-lang.github.io/rfcs/0243-trait-based-exception-handling.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature-gates：`question_mark`、`try_catch`

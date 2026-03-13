@@ -1,4 +1,4 @@
-> 本文為 [RFC 2235](../text/2235-libc-struct-traits.md) 的繁體中文翻譯。
+> 本文為 [RFC 2235](https://rust-lang.github.io/rfcs/2235-libc-struct-traits.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `libc_struct_traits`

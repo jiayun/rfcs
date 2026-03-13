@@ -1,4 +1,4 @@
-> 本文為 [RFC 1047](../text/1047-socket-timeouts.md) 的繁體中文翻譯。
+> 本文為 [RFC 1047](https://rust-lang.github.io/rfcs/1047-socket-timeouts.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: `socket_timeouts`

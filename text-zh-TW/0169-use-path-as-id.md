@@ -1,4 +1,4 @@
-> 本文為 [RFC 0169](../text/0169-use-path-as-id.md) 的繁體中文翻譯。
+> 本文為 [RFC 0169](https://rust-lang.github.io/rfcs/0169-use-path-as-id.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Start Date: 2014-07-16

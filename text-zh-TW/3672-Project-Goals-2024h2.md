@@ -1,4 +1,4 @@
-> 本文為 [RFC 3672](../text/3672-Project-Goals-2024h2.md) 的繁體中文翻譯。
+> 本文為 [RFC 3672](https://rust-lang.github.io/rfcs/3672-Project-Goals-2024h2.html) 的繁體中文翻譯。
 > 如有疑義，以英文原文為準。
 
 - Feature Name: N/A
