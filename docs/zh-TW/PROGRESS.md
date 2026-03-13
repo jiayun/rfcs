@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：122 / 624
+- 已翻譯：145 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -147,6 +147,34 @@
 | 3698-declarative-derive-macros | Declarative Derive Macros | done | 2026-03-12 |
 | 3809-derive-from | Derive From | done | 2026-03-12 |
 
-## Wave 5+
+## Wave 5 — 小型 RFC 批量翻譯 ✅ 完成
 
-其餘 RFC 翻譯進度將在 Wave 5 開始後更新。
+| RFC | 標題 | 狀態 | 日期 |
+|-----|------|------|------|
+| 0050-assert | Assert | done | 2026-03-13 |
+| 0059-remove-tilde | Remove Tilde | done | 2026-03-13 |
+| 0111-index-traits | Index Traits | done | 2026-03-13 |
+| 0151-capture-by-value | Capture by Value | done | 2026-03-13 |
+| 0231-upvar-capture-inference | Upvar Capture Inference | done | 2026-03-13 |
+| 0342-keywords | Keywords | done | 2026-03-13 |
+| 0469-feature-gate-box-patterns | Feature Gate Box Patterns | done | 2026-03-13 |
+| 0522-self-impl | Self in Impl | done | 2026-03-13 |
+| 0968-closure-return-type-syntax | Closure Return Type Syntax | done | 2026-03-13 |
+| 1119-result-expect | Result::expect | done | 2026-03-13 |
+| 1467-volatile | Volatile | done | 2026-03-13 |
+| 1576-macros-literal-matcher | Macros Literal Matcher | done | 2026-03-13 |
+| 1590-macro-lifetimes | Macro Lifetimes | done | 2026-03-13 |
+| 1892-uninitialized-uninhabited | Uninitialized Uninhabited | done | 2026-03-13 |
+| 2043-is-aligned-intrinsic | is_aligned Intrinsic | done | 2026-03-13 |
+| 2296-option-replace | Option::replace | done | 2026-03-13 |
+| 2302-tuple-struct-self-ctor | Tuple Struct Self Ctor | done | 2026-03-13 |
+| 2351-is-sorted | is_sorted | done | 2026-03-13 |
+| 2421-unreservations-2018 | Unreservations 2018 | done | 2026-03-13 |
+| 2457-non-ascii-idents | Non-ASCII Identifiers | done | 2026-03-13 |
+| 2480-liballoc | liballoc | done | 2026-03-13 |
+| 3173-float-next-up-down | Float next_up/next_down | done | 2026-03-13 |
+| 3184-thread-local-cell-methods | Thread-local Cell Methods | done | 2026-03-13 |
+
+## Wave 6+
+
+其餘 RFC 翻譯進度將在 Wave 6 開始後更新。
