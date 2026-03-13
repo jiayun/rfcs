@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：393 / 624
+- 已翻譯：418 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -471,3 +471,33 @@
 | 3771-demote-i686-pc-windows-gnu | done | 2026-03-13 |
 | 3841-demote-x86_64-apple-darwin | done | 2026-03-13 |
 | 3872-crates-io-security | done | 2026-03-13 |
+
+## Wave 16 — 中型 RFC 批量翻譯 VI ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0520-new-array-repeat-syntax | done | 2026-03-13 |
+| 0640-debug-improvements | done | 2026-03-13 |
+| 1328-global-panic-handler | done | 2026-03-13 |
+| 1414-rvalue_static_promotion | done | 2026-03-13 |
+| 1432-replace-slice | done | 2026-03-13 |
+| 1506-adt-kinds | done | 2026-03-13 |
+| 1561-macro-naming | done | 2026-03-13 |
+| 1758-repr-transparent | done | 2026-03-13 |
+| 1869-eprintln | done | 2026-03-13 |
+| 2128-use-nested-groups | done | 2026-03-13 |
+| 2151-raw-identifiers | done | 2026-03-13 |
+| 2203-const-repeat-expr | done | 2026-03-13 |
+| 2333-prior-art | done | 2026-03-13 |
+| 2495-min-rust-version | done | 2026-03-13 |
+| 2521-c_void-reunification | done | 2026-03-13 |
+| 2539-cfg_attr-multiple-attrs | done | 2026-03-13 |
+| 2700-associated-constants-on-ints | done | 2026-03-13 |
+| 2912-rust-analyzer | done | 2026-03-13 |
+| 2959-promote-aarch64-unknown-linux-gnu-to-tier1 | done | 2026-03-13 |
+| 3007-panic-plan | done | 2026-03-13 |
+| 3028-cargo-binary-dependencies | done | 2026-03-13 |
+| 3176-cargo-multi-dep-artifacts | done | 2026-03-13 |
+| 3416-feature-metadata | done | 2026-03-13 |
+| 3606-temporary-lifetimes-in-tail-expressions | done | 2026-03-13 |
+| 3772-build-target-edition | done | 2026-03-13 |
