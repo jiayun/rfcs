@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：493 / 624
+- 已翻譯：518 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -591,3 +591,33 @@
 | 3543-patchable-function-entry | done | 2026-03-13 |
 | 3591-import-trait-associated-functions | done | 2026-03-13 |
 | 3642-thread-spawn-hook | done | 2026-03-13 |
+
+## Wave 20 — 中型 RFC 批量翻譯 X ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0230-remove-runtime | done | 2026-03-13 |
+| 0326-restrict-xXX-to-ascii | done | 2026-03-13 |
+| 0344-conventions-galore | done | 2026-03-13 |
+| 0461-tls-overhaul | done | 2026-03-13 |
+| 0503-prelude-stabilization | done | 2026-03-13 |
+| 0509-collections-reform-part-2 | done | 2026-03-13 |
+| 0639-discriminant-intrinsic | done | 2026-03-13 |
+| 0736-privacy-respecting-fru | done | 2026-03-13 |
+| 1288-time-improvements | done | 2026-03-13 |
+| 1291-promote-libc | done | 2026-03-13 |
+| 1317-ide | done | 2026-03-13 |
+| 1525-cargo-workspace | done | 2026-03-13 |
+| 1607-style-rfcs | done | 2026-03-13 |
+| 1643-memory-model-strike-team | done | 2026-03-13 |
+| 1721-crt-static | done | 2026-03-13 |
+| 2141-alternative-registries | done | 2026-03-13 |
+| 2570-linked-list-cursors | done | 2026-03-13 |
+| 2657-roadmap-2019 | done | 2026-03-13 |
+| 2678-named-custom-cargo-profiles | done | 2026-03-13 |
+| 2689-compiler-team-contributors | done | 2026-03-13 |
+| 2856-project-groups | done | 2026-03-13 |
+| 3127-trim-paths | done | 2026-03-13 |
+| 3231-cargo-asymmetric-tokens | done | 2026-03-13 |
+| 3262-compiler-team-rolling-leads | done | 2026-03-13 |
+| 3631-rustdoc-cfgs-handling | done | 2026-03-13 |
