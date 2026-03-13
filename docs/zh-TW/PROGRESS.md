@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：145 / 624
+- 已翻譯：166 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -175,6 +175,32 @@
 | 3173-float-next-up-down | Float next_up/next_down | done | 2026-03-13 |
 | 3184-thread-local-cell-methods | Thread-local Cell Methods | done | 2026-03-13 |
 
-## Wave 6+
+## Wave 6 — 小型 RFC 批量翻譯 II ✅ 完成
 
-其餘 RFC 翻譯進度將在 Wave 6 開始後更新。
+| RFC | 標題 | 狀態 | 日期 |
+|-----|------|------|------|
+| 0060-rename-strbuf | Rename StrBuf to String | done | 2026-03-13 |
+| 0085-pattern-macros | Pattern Macros | done | 2026-03-13 |
+| 0112-remove-cross-borrowing | Remove Cross-borrowing | done | 2026-03-13 |
+| 0139-remove-cross-borrowing-entirely | Remove Cross-borrowing Entirely | done | 2026-03-13 |
+| 0164-feature-gate-slice-pats | Feature Gate Slice Patterns | done | 2026-03-13 |
+| 0168-mod | Mod | done | 2026-03-13 |
+| 0202-subslice-syntax-change | Subslice Syntax Change | done | 2026-03-13 |
+| 0341-remove-virtual-structs | Remove Virtual Structs | done | 2026-03-13 |
+| 0450-un-feature-gate-some-more-gates | Un-feature-gate Some More Gates | done | 2026-03-13 |
+| 0531-define-rfc-scope | Define RFC Scope | done | 2026-03-13 |
+| 0572-rustc-attribute | Rustc Attribute | done | 2026-03-13 |
+| 0601-replace-be-with-become | Replace be with become | done | 2026-03-13 |
+| 0771-std-iter-once | std::iter::once | done | 2026-03-13 |
+| 0909-move-thread-local-to-std-thread | Move thread_local to std::thread | done | 2026-03-13 |
+| 1030-prelude-additions | Prelude Additions | done | 2026-03-13 |
+| 1131-likely-intrinsic | Likely Intrinsic | done | 2026-03-13 |
+| 1135-raw-pointer-comparisons | Raw Pointer Comparisons | done | 2026-03-13 |
+| 1260-main-reexport | Main Reexport | done | 2026-03-13 |
+| 1300-intrinsic-semantics | Intrinsic Semantics | done | 2026-03-13 |
+| 1419-slice-copy | Slice Copy | done | 2026-03-13 |
+| 2043-is-aligned-intrinsic | is_aligned Intrinsic | done | 2026-03-13 |
+
+## Wave 7+
+
+其餘 RFC 翻譯進度將在 Wave 7 開始後更新。
