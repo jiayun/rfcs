@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：568 / 624
+- 已翻譯：593 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -681,3 +681,33 @@
 | 3519-arbitrary-self-types-v2 | done | 2026-03-13 |
 | 3672-Project-Goals-2024h2 | done | 2026-03-13 |
 | 3716-target-modifiers | done | 2026-03-13 |
+
+## Wave 23 — 中大型 RFC 批量翻譯 XIII ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0809-box-and-in-for-stdlib | done | 2026-03-13 |
+| 1068-rust-governance | done | 2026-03-13 |
+| 1211-mir | done | 2026-03-13 |
+| 1252-open-options | done | 2026-03-13 |
+| 1560-name-resolution | done | 2026-03-13 |
+| 1574-more-api-documentation-conventions | done | 2026-03-13 |
+| 1824-crates.io-default-ranking | done | 2026-03-13 |
+| 1868-portability-lint | done | 2026-03-13 |
+| 1937-ques-in-main | done | 2026-03-13 |
+| 2025-nested-method-calls | done | 2026-03-13 |
+| 2089-implied-bounds | done | 2026-03-13 |
+| 2126-path-clarity | done | 2026-03-13 |
+| 2300-self-in-typedefs | done | 2026-03-13 |
+| 2325-stable-simd | done | 2026-03-13 |
+| 2476-clippy-uno | done | 2026-03-13 |
+| 2803-target-tier-policy | done | 2026-03-13 |
+| 2834-cargo-report-future-incompat | done | 2026-03-13 |
+| 2906-cargo-workspace-deduplicate | done | 2026-03-13 |
+| 3191-debugger-visualizer | done | 2026-03-13 |
+| 3392-leadership-council | done | 2026-03-13 |
+| 3498-lifetime-capture-rules-2024 | done | 2026-03-13 |
+| 3503-frontmatter | done | 2026-03-13 |
+| 3621-derive-smart-pointer | done | 2026-03-13 |
+| 3764-Project-Goals-2025h1 | done | 2026-03-13 |
+| 3849-Project-Goals-2025h2 | done | 2026-03-13 |
