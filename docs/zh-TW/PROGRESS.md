@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：418 / 624
+- 已翻譯：443 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -501,3 +501,33 @@
 | 3416-feature-metadata | done | 2026-03-13 |
 | 3606-temporary-lifetimes-in-tail-expressions | done | 2026-03-13 |
 | 3772-build-target-edition | done | 2026-03-13 |
+
+## Wave 17 — 中型 RFC 批量翻譯 VII ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 1228-placement-left-arrow | done | 2026-03-13 |
+| 1682-field-init-shorthand | done | 2026-03-13 |
+| 1685-deprecate-anonymous-parameters | done | 2026-03-13 |
+| 1909-unsized-rvalues | done | 2026-03-13 |
+| 1990-external-doc-attribute | done | 2026-03-13 |
+| 2124-option-filter | done | 2026-03-13 |
+| 2250-finalize-impl-dyn-syntax | done | 2026-03-13 |
+| 2306-convert-id | done | 2026-03-13 |
+| 2307-concrete-nonzero-types | done | 2026-03-13 |
+| 2437-rustfmt-stability | done | 2026-03-13 |
+| 2574-simd-ffi | done | 2026-03-13 |
+| 2582-raw-reference-mir-operator | done | 2026-03-13 |
+| 2730-cargo-token-from-process | done | 2026-03-13 |
+| 2797-project-ffi-unwind | done | 2026-03-13 |
+| 2867-isa-attribute | done | 2026-03-13 |
+| 2947-crates-io-token-scopes | done | 2026-03-13 |
+| 3027-infallible-promotion | done | 2026-03-13 |
+| 3037-roadmap-2021 | done | 2026-03-13 |
+| 3101-reserved_prefixes | done | 2026-03-13 |
+| 3325-unsafe-attributes | done | 2026-03-13 |
+| 3614-project-goals | done | 2026-03-13 |
+| 3678-final | done | 2026-03-13 |
+| 3692-feature-unification | done | 2026-03-13 |
+| 3791-crate-attr | done | 2026-03-13 |
+| 3817-promote-aarch64-pc-windows-msvc-to-tier-1 | done | 2026-03-13 |
