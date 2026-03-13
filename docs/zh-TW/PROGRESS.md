@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：166 / 624
+- 已翻譯：318 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -199,8 +199,185 @@
 | 1260-main-reexport | Main Reexport | done | 2026-03-13 |
 | 1300-intrinsic-semantics | Intrinsic Semantics | done | 2026-03-13 |
 | 1419-slice-copy | Slice Copy | done | 2026-03-13 |
-| 2043-is-aligned-intrinsic | is_aligned Intrinsic | done | 2026-03-13 |
 
-## Wave 7+
+## Wave 7 — 小型 RFC 批量翻譯 III ✅ 完成
 
-其餘 RFC 翻譯進度將在 Wave 7 開始後更新。
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0184-tuple-accessors | done | 2026-03-13 |
+| 0356-no-module-prefixes | done | 2026-03-13 |
+| 0378-expr-macros | done | 2026-03-13 |
+| 0532-self-in-use | done | 2026-03-13 |
+| 0563-remove-ndebug | done | 2026-03-13 |
+| 0702-rangefull-expression | done | 2026-03-13 |
+| 0888-compiler-fence-intrinsics | done | 2026-03-13 |
+| 1014-stdout-existential-crisis | done | 2026-03-13 |
+| 1054-str-words | done | 2026-03-13 |
+| 1152-slice-string-symmetry | done | 2026-03-13 |
+| 1174-into-raw-fd-socket-handle-traits | done | 2026-03-13 |
+| 1212-line-endings | done | 2026-03-13 |
+| 1521-copy-clone-semantics | done | 2026-03-13 |
+| 1535-stable-overflow-checks | done | 2026-03-13 |
+| 1548-global-asm | done | 2026-03-13 |
+| 1649-atomic-access | done | 2026-03-13 |
+| 1651-movecell | done | 2026-03-13 |
+| 1653-assert_ne | done | 2026-03-13 |
+| 1725-unaligned-access | done | 2026-03-13 |
+| 1849-non-static-type-id | done | 2026-03-13 |
+| 2071-impl-trait-type-alias | done | 2026-03-13 |
+| 2230-bury-description | done | 2026-03-13 |
+| 2341-const-locals | done | 2026-03-13 |
+| 2438-deny-integer-literal-overflow-lint | done | 2026-03-13 |
+| 2509-byte-concat | done | 2026-03-13 |
+| 2836-project-asm | done | 2026-03-13 |
+| 3477-cargo-check-lang-policy | done | 2026-03-13 |
+| 3533-combine-infra-and-release-teams | done | 2026-03-13 |
+
+## Wave 8 — 小型 RFC 批量翻譯 IV ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0026-remove-priv | done | 2026-03-13 |
+| 0115-rm-integer-fallback | done | 2026-03-13 |
+| 0501-consistent_no_prelude_attributes | done | 2026-03-13 |
+| 0558-require-parentheses-for-chained-comparisons | done | 2026-03-13 |
+| 0735-allow-inherent-impls-anywhere | done | 2026-03-13 |
+| 1057-io-error-sync | done | 2026-03-13 |
+| 1096-remove-static-assert | done | 2026-03-13 |
+| 1102-rename-connect-to-join | done | 2026-03-13 |
+| 1219-use-group-as | done | 2026-03-13 |
+| 1307-osstring-methods | done | 2026-03-13 |
+| 1434-contains-method-for-ranges | done | 2026-03-13 |
+| 1440-drop-types-in-const | done | 2026-03-13 |
+| 1498-ipv6addr-octets | done | 2026-03-13 |
+| 1660-try-borrow | done | 2026-03-13 |
+| 1695-add-error-macro | done | 2026-03-13 |
+| 1983-nursery-deprecation | done | 2026-03-13 |
+| 2086-allow-if-let-irrefutables | done | 2026-03-13 |
+| 2420-unreserve-proc | done | 2026-03-13 |
+| 2436-style-guide | done | 2026-03-13 |
+| 2471-lint-test-inner-function | done | 2026-03-13 |
+| 2832-core-net-types | done | 2026-03-13 |
+| 2843-llvm-asm | done | 2026-03-13 |
+| 2872-github-access-policy | done | 2026-03-13 |
+| 3309-style-team | done | 2026-03-13 |
+| 3695-cfg-boolean-literals | done | 2026-03-13 |
+
+## Wave 9 — 小型 RFC 批量翻譯 V ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0008-new-intrinsics | done | 2026-03-13 |
+| 0063-module-file-system-hierarchy | done | 2026-03-13 |
+| 0071-const-block-expr | done | 2026-03-13 |
+| 0086-plugin-registrar | done | 2026-03-13 |
+| 0179-and-mut-patterns | done | 2026-03-13 |
+| 0379-remove-reflection | done | 2026-03-13 |
+| 0430-finalizing-naming-conventions | done | 2026-03-13 |
+| 0438-precedence-of-plus | done | 2026-03-13 |
+| 0446-es6-unicode-escapes | done | 2026-03-13 |
+| 0459-disallow-shadowing | done | 2026-03-13 |
+| 0533-no-array-elem-moves | done | 2026-03-13 |
+| 0574-drain-range | done | 2026-03-13 |
+| 1011-process.exit | done | 2026-03-13 |
+| 1552-contains-method-for-various-collections | done | 2026-03-13 |
+| 1647-allow-self-in-where-clauses | done | 2026-03-13 |
+| 1866-more-readable-assert-eq | done | 2026-03-13 |
+| 2056-allow-trivial-where-clause-constraints | done | 2026-03-13 |
+| 2235-libc-struct-traits | done | 2026-03-13 |
+| 2977-stdsimd | done | 2026-03-13 |
+| 3228-process-process_group | done | 2026-03-13 |
+| 3373-avoid-nonlocal-definitions-in-fns | done | 2026-03-13 |
+| 3391-result_ffi_guarantees | done | 2026-03-13 |
+| 3595-move-crates-io-team-under-dev-tools | done | 2026-03-13 |
+| 3646-remove-crate-transfer-mediation-policy | done | 2026-03-13 |
+| 3722-explicit-extern-abis | done | 2026-03-13 |
+
+## Wave 10 — 小型 RFC 批量翻譯 VI ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0003-attribute-usage | done | 2026-03-13 |
+| 0092-struct-grammar | done | 2026-03-13 |
+| 0131-target-specification | done | 2026-03-13 |
+| 0194-cfg-syntax | done | 2026-03-13 |
+| 0526-fmt-text-writer | done | 2026-03-13 |
+| 0580-rename-collections | done | 2026-03-13 |
+| 0840-no-panic-in-c-string | done | 2026-03-13 |
+| 1058-slice-tail-redesign | done | 2026-03-13 |
+| 1123-str-split-at | done | 2026-03-13 |
+| 1331-grammar-is-canonical | done | 2026-03-13 |
+| 1399-repr-pack | done | 2026-03-13 |
+| 1510-cdylib | done | 2026-03-13 |
+| 1543-integer_atomics | done | 2026-03-13 |
+| 1640-duration-checked-sub | done | 2026-03-13 |
+| 1683-docs-team | done | 2026-03-13 |
+| 1826-change-doc-default-urls | done | 2026-03-13 |
+| 2057-refcell-replace | done | 2026-03-13 |
+| 2345-const-panic | done | 2026-03-13 |
+| 2591-exhaustive-integer-pattern-matching | done | 2026-03-13 |
+| 2707-dotdot-patterns | done | 2026-03-13 |
+| 3180-cargo-cli-crate-type | done | 2026-03-13 |
+| 3307-de-rfc-type-ascription | done | 2026-03-13 |
+| 3509-prelude-2024-future | done | 2026-03-13 |
+| 3531-macro-fragment-policy | done | 2026-03-13 |
+
+## Wave 11 — 小型 RFC 批量翻譯 VII ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0069-ascii-literals | done | 2026-03-13 |
+| 0093-remove-format-intl | done | 2026-03-13 |
+| 0130-box-not-special | done | 2026-03-13 |
+| 0879-small-base-lexing | done | 2026-03-13 |
+| 0940-hyphens-considered-harmful | done | 2026-03-13 |
+| 1193-cap-lints | done | 2026-03-13 |
+| 1194-set-recovery | done | 2026-03-13 |
+| 1229-compile-time-asserts | done | 2026-03-13 |
+| 1443-extended-compare-and-swap | done | 2026-03-13 |
+| 1504-int128 | done | 2026-03-13 |
+| 1623-static | done | 2026-03-13 |
+| 1696-discriminant | done | 2026-03-13 |
+| 2113-dyn-trait-syntax | done | 2026-03-13 |
+| 2169-euclidean-modulo | done | 2026-03-13 |
+| 2344-const-looping | done | 2026-03-13 |
+| 2627-raw-dylib-kind | done | 2026-03-13 |
+| 2835-project-safe-transmute | done | 2026-03-13 |
+| 2841-export-executable-symbols | done | 2026-03-13 |
+| 2992-cfg-target-abi | done | 2026-03-13 |
+| 3016-const-ub | done | 2026-03-13 |
+| 3327-lang-team-advisors | done | 2026-03-13 |
+| 3346-t-opsem | done | 2026-03-13 |
+| 3455-t-test | done | 2026-03-13 |
+| 3593-unprefixed-guarded-strings | done | 2026-03-13 |
+| 3660-crates-io-crate-deletions | done | 2026-03-13 |
+
+## Wave 12 — 中型 RFC 批量翻譯 I ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0001-private-fields | done | 2026-03-13 |
+| 0016-more-attributes | done | 2026-03-13 |
+| 0079-undefined-struct-layout | done | 2026-03-13 |
+| 0089-loadable-lints | done | 2026-03-13 |
+| 0100-partial-cmp | done | 2026-03-13 |
+| 0109-remove-crate-id | done | 2026-03-13 |
+| 0116-no-module-shadowing | done | 2026-03-13 |
+| 0155-anonymous-impl-only-in-same-module | done | 2026-03-13 |
+| 0169-use-path-as-id | done | 2026-03-13 |
+| 0198-slice-notation | done | 2026-03-13 |
+| 0212-restore-int-fallback | done | 2026-03-13 |
+| 0216-collection-views | done | 2026-03-13 |
+| 0240-unsafe-api-location | done | 2026-03-13 |
+| 0256-remove-refcounting-gc-of-t | done | 2026-03-13 |
+| 0339-statically-sized-literals | done | 2026-03-13 |
+| 0404-change-prefer-dynamic | done | 2026-03-13 |
+| 0418-struct-variants | done | 2026-03-13 |
+| 0447-no-unused-impl-parameters | done | 2026-03-13 |
+| 0458-send-improvements | done | 2026-03-13 |
+| 0463-future-proof-literal-suffixes | done | 2026-03-13 |
+| 0486-std-ascii-reform | done | 2026-03-13 |
+| 0494-c_str-and-c_vec-stability | done | 2026-03-13 |
+| 0495-array-pattern-changes | done | 2026-03-13 |
+| 0504-show-stabilization | done | 2026-03-13 |
+| 0505-api-comment-conventions | done | 2026-03-13 |
