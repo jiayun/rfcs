@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：318 / 624
+- 已翻譯：343 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -381,3 +381,33 @@
 | 0495-array-pattern-changes | done | 2026-03-13 |
 | 0504-show-stabilization | done | 2026-03-13 |
 | 0505-api-comment-conventions | done | 2026-03-13 |
+
+## Wave 13 — 中型 RFC 批量翻譯 II ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0832-from-elem-with-love | done | 2026-03-13 |
+| 0839-embrace-extend-extinguish | done | 2026-03-13 |
+| 0921-entry_v3 | done | 2026-03-13 |
+| 1257-drain-range-2 | done | 2026-03-13 |
+| 1270-deprecation | done | 2026-03-13 |
+| 1359-process-ext-unix | done | 2026-03-13 |
+| 1461-net2-mutators | done | 2026-03-13 |
+| 1492-dotdot-in-patterns | done | 2026-03-13 |
+| 1679-panic-safe-slicing | done | 2026-03-13 |
+| 1828-rust-bookshelf | done | 2026-03-13 |
+| 1940-must-use-functions | done | 2026-03-13 |
+| 1961-clamp | done | 2026-03-13 |
+| 2044-license-rfcs | done | 2026-03-13 |
+| 2166-impl-only-use | done | 2026-03-13 |
+| 2338-type-alias-enum-variants | done | 2026-03-13 |
+| 2526-const-wildcard | done | 2026-03-13 |
+| 2789-sparse-index | done | 2026-03-13 |
+| 2837-demote-apple-32bit | done | 2026-03-13 |
+| 3123-rustdoc-scrape-examples | done | 2026-03-13 |
+| 3139-cargo-alternative-registry-auth | done | 2026-03-13 |
+| 3239-cfg-target | done | 2026-03-13 |
+| 3289-source_replacement_ambiguity | done | 2026-03-13 |
+| 3338-style-evolution | done | 2026-03-13 |
+| 3349-mixed-utf8-literals | done | 2026-03-13 |
+| 3624-supertrait-item-shadowing-v2 | done | 2026-03-13 |
