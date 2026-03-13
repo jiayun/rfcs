@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：443 / 624
+- 已翻譯：468 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -531,3 +531,33 @@
 | 3692-feature-unification | done | 2026-03-13 |
 | 3791-crate-attr | done | 2026-03-13 |
 | 3817-promote-aarch64-pc-windows-msvc-to-tier-1 | done | 2026-03-13 |
+
+## Wave 18 — 中型 RFC 批量翻譯 VIII ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0090-lexical-syntax-simplification | done | 2026-03-13 |
+| 0544-rename-int-uint | done | 2026-03-13 |
+| 0803-type-ascription | done | 2026-03-13 |
+| 0873-type-macros | done | 2026-03-13 |
+| 1156-adjust-default-object-bounds | done | 2026-03-13 |
+| 1183-swap-out-jemalloc | done | 2026-03-13 |
+| 1201-naked-fns | done | 2026-03-13 |
+| 1242-rust-lang-crates | done | 2026-03-13 |
+| 1558-closure-to-fn-coercion | done | 2026-03-13 |
+| 1884-unstable-sort | done | 2026-03-13 |
+| 1966-unsafe-pointer-reform | done | 2026-03-13 |
+| 1974-global-allocators | done | 2026-03-13 |
+| 2070-panic-implementation | done | 2026-03-13 |
+| 2289-associated-type-bounds | done | 2026-03-13 |
+| 2316-safe-unsafe-trait-methods | done | 2026-03-13 |
+| 2386-used | done | 2026-03-13 |
+| 2397-do-not-recommend | done | 2026-03-13 |
+| 2645-transparent-unions | done | 2026-03-13 |
+| 2951-native-link-modifiers | done | 2026-03-13 |
+| 3143-cargo-weak-namespaced-features | done | 2026-03-13 |
+| 3243-packages-as-optional-namespaces | done | 2026-03-13 |
+| 3254-types-team | done | 2026-03-13 |
+| 3355-rust-spec | done | 2026-03-13 |
+| 3368-diagnostic-attribute-namespace | done | 2026-03-13 |
+| 3697-declarative-attribute-macros | done | 2026-03-13 |
