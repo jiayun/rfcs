@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：543 / 624
+- 已翻譯：568 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -651,3 +651,33 @@
 | 3599-compiler-team-reorganisation | done | 2026-03-13 |
 | 3662-mergeable-rustdoc-cross-crate-info | done | 2026-03-13 |
 | 3691-trusted-publishing-cratesio | done | 2026-03-13 |
+
+## Wave 22 — 中大型 RFC 批量翻譯 XII ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0403-cargo-build-command | done | 2026-03-13 |
+| 1044-io-fs-2.1 | done | 2026-03-13 |
+| 1236-stabilize-catch-panic | done | 2026-03-13 |
+| 1298-incremental-compilation | done | 2026-03-13 |
+| 1445-restrict-constants-in-patterns | done | 2026-03-13 |
+| 1774-roadmap-2017 | done | 2026-03-13 |
+| 1845-shared-from-slice | done | 2026-03-13 |
+| 1946-intra-rustdoc-links | done | 2026-03-13 |
+| 2045-target-feature | done | 2026-03-13 |
+| 2052-epochs | done | 2026-03-13 |
+| 2102-unnamed-fields | done | 2026-03-13 |
+| 2116-alloc-me-maybe | done | 2026-03-13 |
+| 2136-build-systems | done | 2026-03-13 |
+| 2145-type-privacy | done | 2026-03-13 |
+| 2195-really-tagged-unions | done | 2026-03-13 |
+| 2295-os-str-pattern | done | 2026-03-13 |
+| 2565-formal-function-parameter-attributes | done | 2026-03-13 |
+| 2930-read-buf | done | 2026-03-13 |
+| 2957-cargo-features2 | done | 2026-03-13 |
+| 3013-conditional-compilation-checking | done | 2026-03-13 |
+| 3389-manifest-lint | done | 2026-03-13 |
+| 3424-cargo-script | done | 2026-03-13 |
+| 3519-arbitrary-self-types-v2 | done | 2026-03-13 |
+| 3672-Project-Goals-2024h2 | done | 2026-03-13 |
+| 3716-target-modifiers | done | 2026-03-13 |
