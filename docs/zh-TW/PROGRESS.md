@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：518 / 624
+- 已翻譯：543 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -621,3 +621,33 @@
 | 3231-cargo-asymmetric-tokens | done | 2026-03-13 |
 | 3262-compiler-team-rolling-leads | done | 2026-03-13 |
 | 3631-rustdoc-cfgs-handling | done | 2026-03-13 |
+
+## Wave 21 — 中型 RFC 批量翻譯 XI ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0040-libstd-facade | done | 2026-03-13 |
+| 0218-empty-struct-with-braces | done | 2026-03-13 |
+| 0369-num-reform | done | 2026-03-13 |
+| 0380-stabilize-std-fmt | done | 2026-03-13 |
+| 0439-cmp-ops-reform | done | 2026-03-13 |
+| 0507-release-channels | done | 2026-03-13 |
+| 0528-string-patterns | done | 2026-03-13 |
+| 0823-hash-simplification | done | 2026-03-13 |
+| 1199-simd-infrastructure | done | 2026-03-13 |
+| 1240-repr-packed-unsafe-ref | done | 2026-03-13 |
+| 1479-unix-socket | done | 2026-03-13 |
+| 1644-default-and-expanded-rustc-errors | done | 2026-03-13 |
+| 1728-north-star | done | 2026-03-13 |
+| 1789-as-cell | done | 2026-03-13 |
+| 1969-cargo-prepublish | done | 2026-03-13 |
+| 1977-public-private-dependencies | done | 2026-03-13 |
+| 2314-roadmap-2018 | done | 2026-03-13 |
+| 2318-custom-test-frameworks | done | 2026-03-13 |
+| 2857-roadmap-2020 | done | 2026-03-13 |
+| 3323-restrictions | done | 2026-03-13 |
+| 3516-public-private-dependencies | done | 2026-03-13 |
+| 3529-cargo-path-bases | done | 2026-03-13 |
+| 3599-compiler-team-reorganisation | done | 2026-03-13 |
+| 3662-mergeable-rustdoc-cross-crate-info | done | 2026-03-13 |
+| 3691-trusted-publishing-cratesio | done | 2026-03-13 |
