@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：468 / 624
+- 已翻譯：493 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -561,3 +561,33 @@
 | 3355-rust-spec | done | 2026-03-13 |
 | 3368-diagnostic-attribute-namespace | done | 2026-03-13 |
 | 3697-declarative-attribute-macros | done | 2026-03-13 |
+
+## Wave 19 — 中型 RFC 批量翻譯 IX ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0042-regexps | done | 2026-03-13 |
+| 0980-read-exact | done | 2026-03-13 |
+| 1200-cargo-install | done | 2026-03-13 |
+| 1513-less-unwinding | done | 2026-03-13 |
+| 1581-fused-iterator | done | 2026-03-13 |
+| 1589-rustc-bug-fix-procedure | done | 2026-03-13 |
+| 1636-document_all_features | done | 2026-03-13 |
+| 1925-optional-match-vert | done | 2026-03-13 |
+| 1985-tiered-browser-support | done | 2026-03-13 |
+| 2103-tool-attributes | done | 2026-03-13 |
+| 2137-variadic | done | 2026-03-13 |
+| 2359-subslice-pattern-syntax | done | 2026-03-13 |
+| 2360-bench-black-box | done | 2026-03-13 |
+| 2396-target-feature-1.1 | done | 2026-03-13 |
+| 2504-fix-error | done | 2026-03-13 |
+| 2696-debug-map-key-value | done | 2026-03-13 |
+| 2904-compiler-major-change-process | done | 2026-03-13 |
+| 3185-static-async-fn-in-trait | done | 2026-03-13 |
+| 3192-dyno | done | 2026-03-13 |
+| 3336-maybe-dangling | done | 2026-03-13 |
+| 3463-crates-io-policy-update | done | 2026-03-13 |
+| 3493-precise-pre-release-cargo-update | done | 2026-03-13 |
+| 3543-patchable-function-entry | done | 2026-03-13 |
+| 3591-import-trait-associated-functions | done | 2026-03-13 |
+| 3642-thread-spawn-hook | done | 2026-03-13 |
