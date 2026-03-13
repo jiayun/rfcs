@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：343 / 624
+- 已翻譯：368 / 624
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -411,3 +411,33 @@
 | 3338-style-evolution | done | 2026-03-13 |
 | 3349-mixed-utf8-literals | done | 2026-03-13 |
 | 3624-supertrait-item-shadowing-v2 | done | 2026-03-13 |
+
+## Wave 14 — 中型 RFC 批量翻譯 III ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0556-raw-lifetime | done | 2026-03-13 |
+| 1241-no-wildcard-deps | done | 2026-03-13 |
+| 1268-allow-overlapping-impls-on-marker-traits | done | 2026-03-13 |
+| 1358-repr-align | done | 2026-03-13 |
+| 1415-trim-std-os | done | 2026-03-13 |
+| 1567-long-error-codes-explanation-normalization | done | 2026-03-13 |
+| 1618-ergonomic-format-args | done | 2026-03-13 |
+| 1717-dllimport | done | 2026-03-13 |
+| 1861-extern-types | done | 2026-03-13 |
+| 2011-generic-assert | done | 2026-03-13 |
+| 2027-object_safe_for_dispatch | done | 2026-03-13 |
+| 2046-label-break-value | done | 2026-03-13 |
+| 2196-metabuild | done | 2026-03-13 |
+| 2282-profile-dependencies | done | 2026-03-13 |
+| 2342-const-control-flow | done | 2026-03-13 |
+| 2965-project-error-handling | done | 2026-03-13 |
+| 2972-constrained-naked | done | 2026-03-13 |
+| 3052-optional-authors-field | done | 2026-03-13 |
+| 3114-prelude-2021 | done | 2026-03-13 |
+| 3348-c-str-literal | done | 2026-03-13 |
+| 3453-f16-and-f128 | done | 2026-03-13 |
+| 3491-remove-implicit-features | done | 2026-03-13 |
+| 3558-libtest-json | done | 2026-03-13 |
+| 3671-promote-aarch64-apple-darwin-to-tier-1 | done | 2026-03-13 |
+| 3673-rustdoc-types-maintainers | done | 2026-03-13 |
