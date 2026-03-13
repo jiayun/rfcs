@@ -1,7 +1,7 @@
 # 翻譯進度
 
 ## 總覽
-- 已翻譯：593 / 624
+- 已翻譯：621 / 621 ✅ 全部完成！
 - 進行中：0
 
 ## Wave 1 — 基礎（核心語言特性與流程文件）✅ 完成
@@ -711,3 +711,36 @@
 | 3621-derive-smart-pointer | done | 2026-03-13 |
 | 3764-Project-Goals-2025h1 | done | 2026-03-13 |
 | 3849-Project-Goals-2025h2 | done | 2026-03-13 |
+
+## Wave 24 — 最終波：剩餘全部 RFC ✅ 完成
+
+| RFC | 狀態 | 日期 |
+|-----|------|------|
+| 0235-collections-conventions | done | 2026-03-13 |
+| 0517-io-os-reform | done | 2026-03-13 |
+| 1214-projections-lifetimes-and-wf | done | 2026-03-13 |
+| 1398-kinds-of-allocators | done | 2026-03-13 |
+| 1422-pub-restricted | done | 2026-03-13 |
+| 1620-regex-1.0 | done | 2026-03-13 |
+| 1951-expand-impl-trait | done | 2026-03-13 |
+| 2091-inline-semantic | done | 2026-03-13 |
+| 2388-try-expr | done | 2026-03-13 |
+| 2497-if-let-chains | done | 2026-03-13 |
+| 2500-needle | done | 2026-03-13 |
+| 2523-cfg-path-version | done | 2026-03-13 |
+| 2532-associated-type-defaults | done | 2026-03-13 |
+| 2535-or-patterns | done | 2026-03-13 |
+| 2603-rust-symbol-name-mangling-v0 | done | 2026-03-13 |
+| 2873-inline-asm | done | 2026-03-13 |
+| 2963-rustdoc-json | done | 2026-03-13 |
+| 2996-async-iterator | done | 2026-03-13 |
+| 3058-try-trait-v2 | done | 2026-03-13 |
+| 3458-unsafe-fields | done | 2026-03-13 |
+| 3502-cargo-script | done | 2026-03-13 |
+| 3537-msrv-resolver | done | 2026-03-13 |
+| 3617-precise-capturing | done | 2026-03-13 |
+| 3654-return-type-notation | done | 2026-03-13 |
+| 3681-default-field-values | done | 2026-03-13 |
+| 3834-export-visibility | done | 2026-03-13 |
+| 3848-asm-const-ptr | done | 2026-03-13 |
+| 3873-build-std-context | done | 2026-03-13 |
